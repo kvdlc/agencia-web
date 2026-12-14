@@ -1,0 +1,777 @@
+<#root> {}
+  <et_pb_section> {"admin_label":"Inicio","module_id":"inicio","background_color":"#edf8ff","background_size":"initial","background_position":"top_right","custom_margin":"49px||||false|false","bottom_divider_style":"wave","bottom_divider_height":"200px","bottom_divider_flip":"horizontal"}
+    <et_pb_row> {"module_class":"custom-row-width-981","custom_padding":"4px||54px||false|false"}
+      <et_pb_column> {"custom_padding":"||25px|25px|false|false"}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"45px|||0px|false|false"}
+          TEXT: "Conecta con tus clientes."
+          HTML: </p> <p>Conecta con tus clientes.</p> <p>
+        <dsm_text_notation> {"header_font":"|800|||||||","header_text_color":"#5956E9","header_font_size":"79px","custom_margin":"36px|||||"}
+        <et_pb_text> {"text_text_color":"#6b6b6b","text_font_size":"22px"}
+          TEXT: "Tu startup necesita una web que inspire confianza. ¡Confía en Blis Corp!"
+          HTML: </p> <p>Tu startup necesita una web que inspire confianza. ¡Confía en Blis Corp!</p> <p>
+        <et_pb_button> {"button_url":"#servicios","button_text":"Iniciemos","custom_padding":"15px|50px|15px|35px|true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+      <et_pb_column> {}
+        <et_pb_image> {"custom_margin":"-30px|-100px||-100px|false|true"}
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {"custom_padding":"0px||0px||true|false"}
+        <et_pb_image> {"custom_margin":"||105px||false|false"}
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5"}
+      <et_pb_column> {}
+  <et_pb_section> {"admin_label":"servicios","module_id":"servicios","custom_padding":"||0px||false|false"}
+    <et_pb_row> {"admin_label":"Fila de servicios","module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"20px","text_orientation":"center","custom_margin":"||10px||false|false"}
+          TEXT: "Transforma tu marca, destaca en el mercado"
+          HTML: </p> <p>Transforma tu marca, destaca en el mercado</p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Expertos en estrategia creativa"
+          HTML: </p> <h2>Expertos en estrategia creativa</h2> <p>
+        <et_pb_text> {"text_orientation":"center"}
+          TEXT: "Crea logos únicos, videos impactantes y webs funcionales con Blis Corp"
+          HTML: </p> <p>Crea logos únicos, videos impactantes y webs funcionales con Blis Corp</p> <p>
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Creación de logo"
+          HTML: </p> <p>Creación de logo</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Diseñamos y entregamos logos únicos que reflejan la esencia de tu marca."
+          HTML: </p> <p>Diseñamos y entregamos logos únicos que reflejan la esencia de tu marca.</p> <p>
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Manual de marca"
+          HTML: </p> <p>Manual de marca</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Organizamos, estructuramos y documentamos las pautas para que tu identidad visual VENDA!"
+          HTML: </p> <p>Organizamos, estructuramos y documentamos las pautas para que tu identidad visual VENDA!</p> <p>
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Edición de video"
+          HTML: </p> <p>Edición de video</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Planificamos, editamos y producimos videos que transmiten tu mensaje con impacto"
+          HTML: </p> <p>Planificamos, editamos y producimos videos que transmiten tu mensaje con impacto</p> <p>
+    <et_pb_row> {"module_id":"servicios2","module_class":"custom-row-width-981"}
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Generación de contenido"
+          HTML: </p> <p>Generación de contenido</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Analizamos, creamos y publicamos contenido estratégico para mantener tu marca relevante y activa."
+          HTML: </p> <p>Analizamos, creamos y publicamos contenido estratégico para mantener tu marca relevante y activa.</p> <p>
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Mini webs"
+          HTML: </p> <p>Mini webs</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Diseñamos, desarrollamos y optimizamos webs rápidas y efectivas, ideales para emprendedores o profesionales que quieren estar en internet"
+          HTML: </p> <p>Diseñamos, desarrollamos y optimizamos webs rápidas y efectivas, ideales para emprendedores o profesionales que quieren estar en internet</p> <p>
+      <et_pb_column> {"background_color":"#FFFFFF","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png","background_size":"initial","background_position":"top_center","custom_padding":"35px|35px|35px|35px|true|true","border_color_all":"#f7f7f7","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0)"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_text> {"text_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","text_font_size":"30px","background_color":"RGBA(255,255,255,0)","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"25px||15px||false|false"}
+          TEXT: "Página web"
+          HTML: </p> <p>Página web</p> <p>
+        <et_pb_text> {"text_font_size":"16px","text_orientation":"center","custom_margin":"||0px||false|false","custom_padding":"||30px||false|false"}
+          TEXT: "Planificamos, maquetamos y entregamos páginas completas que combinan diseño y funcionalidad para conectar con tus clientes."
+          HTML: </p> <p>Planificamos, maquetamos y entregamos páginas completas que combinan diseño y funcionalidad para conectar con tus clientes.</p> <p>
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"0px||0px||true|false"}
+      <et_pb_column> {}
+  <et_pb_section> {"admin_label":"listo para ir al siguiente nivel","module_id":"listo","custom_margin":"125px||||false|false"}
+    <et_pb_row> {"module_class":"custom-row-width-981","background_color":"#edf8ff","background_size":"initial","background_position":"bottom_right","custom_margin":"||||false|false","custom_padding":"0px|43px|0px|43px|false|true"}
+      <et_pb_column> {"custom_padding":"75px||75px||true|false"}
+        <et_pb_image> {"custom_margin":"||0px||false|false","custom_padding":"||0px||false|false"}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Haz que tu marca sea inolvidable"
+          HTML: </p> <p>Haz que tu marca sea inolvidable</p> <p>
+        <et_pb_text> {"text_font_size":"14px","custom_padding":"|0px||||"}
+          TEXT: "¿Listo para ir al siguiente nivel?"
+          HTML: </p> <h2>¿Listo para ir</h2> <h2>al siguiente</h2> <h2>nivel?</h2> <p>
+        <et_pb_button> {"button_url":"#nosotros","button_text":"¡Vamos!","custom_margin":"||0px||false|false","custom_padding":"15px|35px|15px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+        <et_pb_divider> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+        <et_pb_image> {"admin_label":"3","custom_margin":"-140px|-50px|0px|-50px|false|true"}
+  <et_pb_section> {"admin_label":"Nosotros","module_id":"nosotros","custom_padding":"||0px||false|false"}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996"}
+      <et_pb_column> {}
+    <et_pb_row> {"admin_label":"4","module_class":"custom-row-width-981","custom_padding":"||0px||false|false"}
+      <et_pb_column> {"custom_padding":"100px||||false|false"}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Dale vida a tu marca."
+          HTML: </p> <p>Dale vida a tu marca.</p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Nos involucramos con tus ventas"
+          HTML: </p> <h2>Nos involucramos con tus ventas</h2> <p>
+        <et_pb_text> {"text_text_color":"#a0a0a0","text_font_size":"22px"}
+          TEXT: "Te brindamos soluciones que se involucran directamente con que tu negocio pueda generar más ingresos día con día."
+          HTML: </p> <p>Te brindamos soluciones que se involucran directamente con que tu negocio pueda generar más ingresos día con día.</p> <p>
+        <et_pb_button> {"button_url":"#aportar","button_text":"¿Iniciamos?","custom_padding":"15px|35px|15px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+        <et_pb_image> {"align":"center"}
+        <et_pb_image> {}
+        <et_pb_image> {"align":"right"}
+        <et_pb_image> {"align":"center"}
+  <et_pb_section> {"background_color":"RGBA(255,255,255,0)","custom_margin":"||-50px||false|false","custom_padding":"0px||0px||false|false"}
+    <et_pb_row> {"module_class":"custom-row-width-981","custom_padding":"0px||20px|25px|false|false"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_font_size":"20px"}
+          TEXT: "Impulsando marcas."
+          HTML: </p> <p>Impulsando marcas.</p> <p>
+    <et_pb_row> {"module_class":"logos-row custom-row-width-981","background_color":"#FFFFFF","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.08)"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+  <et_pb_section> {"admin_label":"trabajamos para aportar a tu exito","background_color":"#edf8ff","custom_padding":"250px||0px||false|false","top_divider_style":"wave","top_divider_color":"#FFFFFF","top_divider_height":"175px","top_divider_flip":"horizontal","bottom_divider_style":"wave","bottom_divider_color":"#FFFFFF","bottom_divider_height":"125px"}
+    <et_pb_row> {"admin_label":"5","module_id":"aportar","module_class":"custom-row-width-981","custom_padding":"||0px||false|false"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"20px","text_orientation":"center","custom_margin":"||10px||false|false"}
+          TEXT: "<div class="flex w-full flex-col gap-1 empty:hidden first:pt-"
+          HTML: </p> <div class="flex max-w-full flex-col"> <div data-message-author-role="assistant" data-message-id="99ce99bc-5ba4-4da3-a33a-5e8ae9b02d85" dir="auto" class="min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5" data-message-model-slug="gpt-4o"> <div class="flex w-full flex-col gap-1 empty:hidden first:pt-
+          <3px> {}
+            TEXT: ""> Creaciones que inspiran emociones y generan conexión."
+        <et_pb_text> {"module_class":"title-gradient","custom_padding":"||75px||false|false"}
+          TEXT: "Trabajamos para aportar a tu éxito"
+          HTML: </p> <h2>Trabajamos para aportar a tu éxito</h2> <p>
+    <et_pb_row> {"module_class":"custom-row-width-981","background_size":"initial","background_position":"top_center"}
+      <et_pb_column> {"background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_image> {"align":"center","custom_margin":"-100px||20px||false|false"}
+        <et_pb_text> {"custom_margin":"||15px||false|false"}
+          TEXT: "Paleta de color"
+          HTML: </p> <h3>Paleta de color</h3> <p>
+        <et_pb_text> {"text_font_size":"14px","text_orientation":"center"}
+          TEXT: "Creamos combinaciones únicas que reflejan tu identidad."
+          HTML: </p> <p>Creamos combinaciones únicas que reflejan tu identidad.</p> <p>
+      <et_pb_column> {}
+        <et_pb_image> {"align":"right"}
+        <et_pb_image> {"custom_margin":"-180px|-135px||-135px|false|true"}
+      <et_pb_column> {"background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_image> {"align":"center","custom_margin":"-100px||10px|35px|false|false"}
+        <et_pb_text> {"custom_margin":"||15px||false|false"}
+          TEXT: "Imágenes de calidad"
+          HTML: </p> <h3>Imágenes de calidad</h3> <p>
+        <et_pb_text> {"text_font_size":"14px","text_orientation":"center"}
+          TEXT: "Diseñamos imágenes que inspiran y conectan con tu audiencia."
+          HTML: </p> <p>Diseñamos imágenes que inspiran y conectan con tu audiencia.</p> <p>
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996"}
+      <et_pb_column> {}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+  <et_pb_section> {"admin_label":"Nosotros","module_id":"nosotros"}
+    <et_pb_row> {"admin_label":"6","module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Sobre nosotros"
+          HTML: </p> <p>Sobre nosotros</p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Hacemos que tu negocio genere ingresos en línea"
+          HTML: </p> <h2>Hacemos que tu negocio genere ingresos en línea</h2> <p>
+        <et_pb_text> {"text_text_color":"#a0a0a0","text_font_size":"22px"}
+          TEXT: "Creamos soluciones digitales diseñadas para aumentar tus ventas y maximizar tus ganancias."
+          HTML: </p> <p>Creamos soluciones digitales diseñadas para aumentar tus ventas y maximizar tus ganancias.</p> <p>
+        <et_pb_button> {"button_url":"#","button_text":"Quiero Vender","custom_padding":"15px|35px|15px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center","custom_margin":"|-100px||70px|false|false"}
+        <et_pb_image> {"custom_margin":"|||-50px|false|false"}
+    <et_pb_row> {"background_color":"gcid-c206024e-1a97-4ece-ab59-f1d0395e0dc2","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+  <et_pb_section> {"admin_label":"Haz que tu marca sea","module_id":"marca","background_color":"#edf8ff","custom_padding":"200px||150px||false|false","top_divider_style":"wave","top_divider_color":"#FFFFFF","top_divider_height":"175px","top_divider_flip":"horizontal","bottom_divider_style":"wave","bottom_divider_color":"#FFFFFF","bottom_divider_height":"125px"}
+    <et_pb_row> {"admin_label":"7","module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"20px","text_orientation":"center","custom_margin":"||10px||false|false"}
+          TEXT: "Destaca entre la multitud"
+          HTML: </p> <p><strong>Destaca entre la multitud</strong></p> <p>
+        <dsm_typing_effect> {"header_font":"|700|||||||","header_text_align":"center","header_text_color":"#5956E9","header_font_size":"59px"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <et_pb_image> {"align":"center"}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5","custom_padding":"0px||0px||true|false"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996","custom_padding":"0px||0px||true|false"}
+      <et_pb_column> {}
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {"custom_padding":"50px||||false|false"}
+        <et_pb_blurb> {"title":"1. Cuéntanos tu idea","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-1.png?_t=1734264956","header_font":"|700|||||||","header_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font_size":"20px","body_font_size":"16px","body_line_height":"1.4em","background_color":"#FFFFFF","custom_margin":"||0px||false|false","custom_padding":"25px|25px|25px|25px|false|true","border_color_all":"rgba(54,49,79,0.16)","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+          TEXT: "Comparte los detalles de tu negocio y tus objetivos. y convertiremos tus ideas en una estrategia ganadora."
+          HTML: </p> <p>Comparte los detalles de tu negocio y tus objetivos. y convertiremos tus ideas en una estrategia ganadora.</p> <p>
+        <et_pb_image> {"custom_margin":"10px||-5px|-50px|false|false"}
+        <et_pb_blurb> {"title":"2. Diseñamos y creamos","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-2.png?_t=1734265023","header_font":"|700|||||||","header_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font_size":"20px","body_font_size":"16px","body_line_height":"1.4em","background_color":"#FFFFFF","custom_margin":"||0px||false|false","custom_padding":"25px|25px|25px|25px|false|true","border_color_all":"rgba(54,49,79,0.16)","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+          TEXT: "Desarrollamos el logo, contenido y página web que se ajuste a las necesidades de tu mercado."
+          HTML: </p> <p>Desarrollamos el logo, contenido y página web que se ajuste a las necesidades de tu mercado.</p> <p>
+        <et_pb_image> {"custom_margin":"10px||-5px|-50px|false|false"}
+        <et_pb_blurb> {"title":"3. Lanza y crece","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/icon-3.png?_t=1734265074","header_font":"|700|||||||","header_text_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font_size":"20px","body_font_size":"16px","body_line_height":"1.4em","background_color":"#FFFFFF","custom_margin":"||42px||false|false","custom_padding":"25px|25px|25px|25px|false|true","border_color_all":"rgba(54,49,79,0.16)","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+          TEXT: "Con todo listo, empieza a atraer clientes, generar ingresos y posicionar tu marca en el mercado."
+          HTML: </p> <p>Con todo listo, empieza a atraer clientes, generar ingresos y posicionar tu marca en el mercado.</p> <p>
+        <et_pb_button> {"button_url":"#portafolio","button_text":"¡INICIEMOS AHORA!","button_alignment":"center","custom_padding":"15px|35px|15px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+      <et_pb_column> {"background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/planets-1.png","background_size":"initial","background_position":"top_center"}
+        <et_pb_image> {"align":"center"}
+  <et_pb_section> {"admin_label":"portafolio","module_id":"portafolio","background_color":"#ffffff","custom_padding":"34px||120px|||"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <dsm_glitch_text> {"header_font":"|800|||||||","header_text_align":"center","header_text_color":"#5956E9","header_font_size":"89px","text_orientation":"center","custom_padding":"||36px|||"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <dnxte_3d_flipbox> {}
+        <dnxte_3d_flipbox> {}
+      <et_pb_column> {}
+        <dsm_image_carousel> {"arrow_color":"#FFFFFF"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <dnxte_3d_flipbox> {}
+      <et_pb_column> {}
+        <dsm_image_carousel> {"arrow_color":"#FFFFFF"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <dnxte_3d_flipbox> {}
+      <et_pb_column> {}
+        <dsm_image_carousel> {"arrow_color":"#FFFFFF"}
+    <et_pb_row> {}
+      <et_pb_column> {}
+        <dnxte_3d_flipbox> {}
+      <et_pb_column> {}
+        <dsm_image_carousel> {"arrow_color":"#FFFFFF"}
+  <et_pb_section> {"admin_label":"Testimonios","module_id":"testimonios","background_size":"initial","background_position":"bottom_center","custom_padding":"||150px||false|false","bottom_divider_style":"wave","bottom_divider_color":"#FFFFFF"}
+    <et_pb_row> {"admin_label":"9","module_class":"custom-row-width-981","custom_margin":"27px|auto||auto|false|false","custom_padding":"||0px||false|false"}
+      <et_pb_column> {}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Testimonios"
+          HTML: </p> <p>Testimonios</p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Lo que dicen nuestros clientes"
+          HTML: </p> <h2>Lo que dicen nuestros clientes</h2> <p>
+    <et_pb_row> {"admin_label":"Testimonials desktop","module_class":"custom-row-width-981","custom_padding":"|50px||50px|false|true"}
+      <et_pb_column> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Necesitaba un logo que reflejara la esencia de mi tienda de artesanías. Blis Corp escuchó mis ideas y las transformó en un diseño profesional y atractivo. Desde que lo implementé, los clientes me reconocen más fácilmente. Fue el inicio de mi crecimiento.»"
+          HTML: </p> <p><span><em>«Necesitaba un logo que reflejara la esencia de mi tienda de artesanías. Blis Corp escuchó mis ideas y las transformó en un diseño profesional y atractivo. Desde que lo implementé, los clientes me reconocen más fácilmente. Fue el inicio de mi crecimiento.»</em> </span></p> <p>
+        <et_pb_blurb> {"title":"Irene de la Cruz","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-5.png?_t=1734368970","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Joyería Finexas"
+          HTML: </p> <p>Joyería Finexas</p> <p>
+      <et_pb_column> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Siempre tuve problemas para mantener una imagen coherente en mi negocio. Blis Corp creó un manual de marca que organizó todo: colores, tipografías y estilo visual. Ahora, mi presencia es más profesional, y he notado cómo los clientes confían más en mi marca.»"
+          HTML: </p> <p>«Siempre tuve problemas para mantener una imagen coherente en mi negocio. Blis Corp creó un manual de marca que organizó todo: colores, tipografías y estilo visual. Ahora, mi presencia es más profesional, y he notado cómo los clientes confían más en mi marca.»</p> <p>
+        <et_pb_blurb> {"title":"José García","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer.png?_t=1734368996","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Prisma Motors"
+          HTML: </p> <p>Prisma Motors</p> <p>
+      <et_pb_column> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Quería lanzar mi curso online, pero no sabía cómo crear un video promocional atractivo. Blis Corp editó el material con profesionalismo, logrando captar la atención de mis primeros estudiantes. ¡Fue clave para el lanzamiento!»"
+          HTML: </p> <p>«Quería lanzar mi curso online, pero no sabía cómo crear un video promocional atractivo. Blis Corp editó el material con profesionalismo, logrando captar la atención de mis primeros estudiantes. ¡Fue clave para el lanzamiento!»</p> <p>
+        <et_pb_blurb> {"title":"Juan Carlos Rodriguez","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-6.png?_t=1734369025","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Xpand Capital"
+          HTML: </p> <p>Xpand Capital</p> <p>
+      <et_pb_column> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Soy emprendedora y necesitaba una página sencilla para mostrar mis productos. Blis Corp creó una mini web rápida y funcional, y gracias a eso mis clientes pueden contactarme directamente. Mis ventas mejoraron de inmediato.»"
+          HTML: </p> <p>«Soy emprendedora y necesitaba una página sencilla para mostrar mis productos. Blis Corp creó una mini web rápida y funcional, y gracias a eso mis clientes pueden contactarme directamente. Mis ventas mejoraron de inmediato.»</p> <p>
+        <et_pb_blurb> {"title":"Valeria Jiménez","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-4.png?_t=1734369043","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Venus Centro Estético"
+          HTML: </p> <p>Venus Centro Estético</p> <p>
+    <et_pb_row> {"admin_label":"Testimonials tablet and mobile","custom_padding":"|50px||50px|false|true"}
+      <et_pb_column> {"background_color":"#209F89","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Mi cuenta de redes sociales estaba inactiva y apenas tenía interacción. Blis Corp comenzó a generar contenido estratégico para mi negocio, y en tres meses, mis ventas aumentaron un 25%. Ahora mis clientes siempre están al tanto de mis productos.»"
+          HTML: </p> <p>«Mi cuenta de redes sociales estaba inactiva y apenas tenía interacción. Blis Corp comenzó a generar contenido estratégico para mi negocio, y en tres meses, mis ventas aumentaron un 25%. Ahora mis clientes siempre están al tanto de mis productos.»</p> <p>
+        <et_pb_blurb> {"title":"Gabriela Ortiz","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/461083892_1507365616622199_8526680420156406999_n.jpg?_t=1734371435","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Galu Inmobiliaria"
+          HTML: </p> <p>Galu Inmobiliaria</p> <p>
+      <et_pb_column> {"background_color":"#209F89","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(255,255,255,0.3)"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px"}
+          TEXT: "«Mi negocio necesitaba crecer, pero no tenía presencia online. Blis Corp diseñó una página web completa con todo lo que necesitaba. Ahora recibo pedidos directamente desde el sitio y he duplicado mis ingresos en seis meses.»"
+          HTML: </p> <p>«Mi negocio necesitaba crecer, pero no tenía presencia online. Blis Corp diseñó una página web completa con todo lo que necesitaba. Ahora recibo pedidos directamente desde el sitio y he duplicado mis ingresos en seis meses.»</p> <p>
+        <et_pb_blurb> {"title":"Alejandro Vargas","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Captura-de-pantalla-2024-12-16-125725.png?_t=1734371881","header_text_color":"#FFFFFF","header_font_size":"18px","body_text_color":"rgba(255,255,255,0.46)","body_font_size":"14px","body_line_height":"1em"}
+          TEXT: "Founder of DiviSeo"
+          HTML: </p> <p>Founder of DiviSeo</p> <p>
+  <et_pb_section> {"admin_label":"Pricing table","module_id":"precios"}
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"20px","text_orientation":"center","custom_margin":"||10px||false|false","custom_padding":"0px|||||"}
+          TEXT: "Invierte en tu negocio, obtén resultados."
+          HTML: </p> <p>Invierte en tu negocio, obtén resultados.</p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Soluciones accesibles para impulsar tu marca."
+          HTML: </p> <h2>Soluciones accesibles para impulsar tu marca.</h2> <p>
+        <et_pb_text> {"text_orientation":"center"}
+          TEXT: "Elige el paquete que se ajuste a tus necesidades y empieza a generar ingresos hoy."
+          HTML: </p> <p>Elige el paquete que se ajuste a tus necesidades y empieza a generar ingresos hoy.</p> <p>
+    <et_pb_row> {"admin_label":"Toggle","module_class":"pt-v3-price-toggle-row custom-row-width-981","custom_padding":"||25px||false|false"}
+      <et_pb_column> {"module_class":"pt-v3-price-toggle-container","background_color":"#FFFFFF","border_width_all":"3px","border_color_all":"#FFFFFF","box_shadow_style":"preset2","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_button> {"button_url":"#monthly","button_text":"Branding","module_class":"pt-v3-price-toggle pt-v3-month-price-button et_pb_button pt-v3-active-price-toggle","custom_margin":"||0px||false|false","custom_padding":"7px|25px|7px|25px|true|true"}
+        <et_pb_button> {"button_url":"#yearly","button_text":"Página web","module_class":"pt-v3-price-toggle pt-v3-year-price-button et_pb_button","custom_margin":"||0px||false|false","custom_padding":"7px|25px|7px|25px|true|true"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"13px","background_color":"#ffe87a","text_orientation":"right","custom_margin":"|-43px||-43px|false|true","custom_padding":"3px|10px|3px|10px|true|true"}
+          TEXT: "¿Con qué iniciamos?"
+          HTML: </p> <p>¿Con qué iniciamos?</p> <p>
+        <et_pb_image> {"align":"right"}
+    <et_pb_row> {"admin_label":"monthly","module_id":"pt-v3-month-row","module_class":"pt-v3-month-item et_pb_equal_columns pt-v3-column pt-v3-switch-toggle-item","custom_padding":"||50px||false|false"}
+      <et_pb_column> {"module_class":"pt-v3-column","background_color":"#209F89","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <dsm_glitch_text> {"header_font":"|700|||||||","header_text_color":"#FFFFFF","header_font_size":"28px","custom_margin":"48px|35px||35px|false|true"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"22px","text_orientation":"center","custom_padding":"|35px||35px|false|true"}
+          TEXT: "Invierte en el crecimiento de tu marca."
+          HTML: </p> <p><span>Invierte </span><span>en el crecimiento </span><span>de tu marca. </span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-publicidad-personalizada-280694","button_text":"Cotización a medida","button_alignment":"center","custom_padding":"8px|37px|8px|54px|true|false"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_image> {}
+        <et_pb_image> {"align":"right"}
+        <et_pb_image> {}
+        <et_pb_image> {"align":"right"}
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_blurb> {"title":"Creación de logotipo","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Lo mejor para iniciar"
+          HTML: </p> <p>Lo mejor para iniciar</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 80 / entrega 3 días"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>80<span class="pt-v6-custom-pricing-per-month">/ entrega 3 días</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-logo-280696","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El paquete incluye:"
+          HTML: </p> <p>El paquete incluye:</p> <p>
+        <et_pb_blurb> {"title":"3 Propuestas de logo. ","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Paleta de colores.","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Tipografía","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Imagen en 3D","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"1 Post para Redes.","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_code> {"admin_label":"CSS","custom_margin":"0px||0px||false|false","custom_padding":"0px||0px||false|false"}
+          TEXT: "<!--"
+          HTML: </p> <style><!--
+          <et_pb_line_break_holder> {}
+            TEXT: "--> <!--"
+            <et_pb_line_break_holder> {}
+              TEXT: "-->/* ### Pricing toggle v3 - active bg and text color ### */<!--"
+              <et_pb_line_break_holder> {}
+                TEXT: "-->body #page-container .et_pb_section .pt-v3-active-price-toggle.et_pb_button {<!--"
+                <et_pb_line_break_holder> {}
+                  TEXT: "--> background-color: #5956e9 !important; /* toggle color */<!--"
+                  <et_pb_line_break_holder> {}
+                    TEXT: "--> color: #ffffff !important; /* toggle text color */<!--"
+                    <et_pb_line_break_holder> {}
+                      TEXT: "-->} <!--"
+                      <et_pb_line_break_holder> {}
+                        TEXT: "--> <!--"
+                        <et_pb_line_break_holder> {}
+                          TEXT: "-->.pt-v3-button-column .et_pb_button_module_wrapper {<!--"
+                          <et_pb_line_break_holder> {}
+                            TEXT: "--> width: 100%; <!--"
+                            <et_pb_line_break_holder> {}
+                              TEXT: "-->}<!--"
+                              <et_pb_line_break_holder> {}
+                                TEXT: "--> <!--"
+                                <et_pb_line_break_holder> {}
+                                  TEXT: "-->.pt-v3-button {<!--"
+                                  <et_pb_line_break_holder> {}
+                                    TEXT: "--> width: calc(100% - 70px); <!--"
+                                    <et_pb_line_break_holder> {}
+                                      TEXT: "--> display: flex !important;<!--"
+                                      <et_pb_line_break_holder> {}
+                                        TEXT: "--> justify-content: center;<!--"
+                                        <et_pb_line_break_holder> {}
+                                          TEXT: "-->}<!--"
+                                          <et_pb_line_break_holder> {}
+                                            TEXT: "--> <!--"
+                                            <et_pb_line_break_holder> {}
+                                              TEXT: "-->.pt-v3-column {<!--"
+                                              <et_pb_line_break_holder> {}
+                                                TEXT: "--> min-height: 550px; <!--"
+                                                <et_pb_line_break_holder> {}
+                                                  TEXT: "-->} <!--"
+                                                  <et_pb_line_break_holder> {}
+                                                    TEXT: "--> <!--"
+                                                    <et_pb_line_break_holder> {}
+                                                      TEXT: "-->/* ### Pricing font-sizes ### */<!--"
+                                                      <et_pb_line_break_holder> {}
+                                                        TEXT: "-->.pt-v6-custom-pricing-dollar-sign {<!--"
+                                                        <et_pb_line_break_holder> {}
+                                                          TEXT: "--> font-size: 20px; <!--"
+                                                          <et_pb_line_break_holder> {}
+                                                            TEXT: "--> margin-right: 5px; <!--"
+                                                            <et_pb_line_break_holder> {}
+                                                              TEXT: "--> vertical-align: text-top;<!--"
+                                                              <et_pb_line_break_holder> {}
+                                                                TEXT: "-->}<!--"
+                                                                <et_pb_line_break_holder> {}
+                                                                  TEXT: "--><!--"
+                                                                  <et_pb_line_break_holder> {}
+                                                                    TEXT: "-->.pt-v6-custom-pricing-per-month {<!--"
+                                                                    <et_pb_line_break_holder> {}
+                                                                      TEXT: "--> font-size: 14px; <!--"
+                                                                      <et_pb_line_break_holder> {}
+                                                                        TEXT: "-->} <!--"
+                                                                        <et_pb_line_break_holder> {}
+                                                                          TEXT: "--> <!--"
+                                                                          <et_pb_line_break_holder> {}
+                                                                            TEXT: "-->/* ### Price toggle v3 ### */<!--"
+                                                                            <et_pb_line_break_holder> {}
+                                                                              TEXT: "-->.pt-v3-price-toggle-row {<!--"
+                                                                              <et_pb_line_break_holder> {}
+                                                                                TEXT: "--> display: flex;<!--"
+                                                                                <et_pb_line_break_holder> {}
+                                                                                  TEXT: "--> justify-content: center;<!--"
+                                                                                  <et_pb_line_break_holder> {}
+                                                                                    TEXT: "-->}<!--"
+                                                                                    <et_pb_line_break_holder> {}
+                                                                                      TEXT: "--><!--"
+                                                                                      <et_pb_line_break_holder> {}
+                                                                                        TEXT: "-->.pt-v3-price-toggle-row .pt-v3-price-toggle-container {<!--"
+                                                                                        <et_pb_line_break_holder> {}
+                                                                                          TEXT: "--> display:inline-flex;<!--"
+                                                                                          <et_pb_line_break_holder> {}
+                                                                                            TEXT: "--> width: auto!important;<!--"
+                                                                                            <et_pb_line_break_holder> {}
+                                                                                              TEXT: "--> overflow: visible;<!--"
+                                                                                              <et_pb_line_break_holder> {}
+                                                                                                TEXT: "-->}<!--"
+                                                                                                <et_pb_line_break_holder> {}
+                                                                                                  TEXT: "--><!--"
+                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                    TEXT: "-->body #page-container .et_pb_section .pt-v3-active-price-toggle.et_pb_button {<!--"
+                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                      TEXT: "--> box-shadow: 0 0px 18px 0 rgb(0 0 0 / 20%);<!--"
+                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                        TEXT: "-->}<!--"
+                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                          TEXT: "--><!--"
+                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                            TEXT: "-->.pt-v3-month-item.et_pb_equal_columns {<!--"
+                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                              TEXT: "--> display: none;<!--"
+                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                TEXT: "-->}<!--"
+                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                  TEXT: "--><!--"
+                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                    TEXT: "-->.pt-v3-year-item.et_pb_equal_columns {<!--"
+                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                      TEXT: "--> display: none;<!--"
+                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                        TEXT: "-->}<!--"
+                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                          TEXT: "--><!--"
+                                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                                            TEXT: "-->.pt-v3-switch-toggle-item.et_pb_equal_columns {<!--"
+                                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                                              TEXT: "--> display: block;<!--"
+                                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                                TEXT: "-->}<!--"
+                                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                                  TEXT: "--> <!--"
+                                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                                    TEXT: "-->.et_pb_section_sticky .pt-v3-year-item.et-last-child {<!--"
+                                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                                      TEXT: "--> padding-bottom: 50px !important;<!--"
+                                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                                        TEXT: "-->} <!--"
+                                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                                          TEXT: "--> <!--"
+                                                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                                                            TEXT: "-->@media screen and (min-width: 981px) and (max-width: 1300px){<!--"
+                                                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                                                              TEXT: "-->#custom-row-95 {<!--"
+                                                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                                                TEXT: "--> width: 95% !important;<!--"
+                                                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                                                  TEXT: "-->}} <!--"
+                                                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                                                    TEXT: "--><!--"
+                                                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                                                      TEXT: "--> <!--"
+                                                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                                                        TEXT: "--><!--"
+                                                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                                                          TEXT: "--> <!--"
+                                                                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                                                                            TEXT: "-->// Pricing toggle v3<!--"
+                                                                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                                                                              TEXT: "--><!--"
+                                                                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                                                                TEXT: "-->jQuery(document).ready(function(){<!--"
+                                                                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                                                                  TEXT: "--> jQuery(".pt-v3-price-toggle").click(function() { <!--"
+                                                                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                                                                    TEXT: "--> jQuery('.pt-v3-price-toggle').removeClass('pt-v3-active-price-toggle');<!--"
+                                                                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                                                                      TEXT: "--> jQuery(this).addClass('pt-v3-active-price-toggle');<!--"
+                                                                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                                                                        TEXT: "--> }); <!--"
+                                                                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                                                                          TEXT: "-->});<!--"
+                                                                                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                                                                                            TEXT: "--> <!--"
+                                                                                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                                                                                              TEXT: "-->jQuery(document).ready(function(){<!--"
+                                                                                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                                                                                TEXT: "--> jQuery(".pt-v3-month-price-button").click(function(){<!--"
+                                                                                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                                                                                  TEXT: "--> jQuery(".pt-v3-month-item").addClass("pt-v3-switch-toggle-item");<!--"
+                                                                                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                                                                                    TEXT: "--> jQuery('.pt-v3-year-item').removeClass('pt-v3-switch-toggle-item');<!--"
+                                                                                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                                                                                      TEXT: "--> });<!--"
+                                                                                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                                                                                        TEXT: "-->});<!--"
+                                                                                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                                                                                          TEXT: "--> <!--"
+                                                                                                                                                                                          <et_pb_line_break_holder> {}
+                                                                                                                                                                                            TEXT: "-->jQuery(document).ready(function(){<!--"
+                                                                                                                                                                                            <et_pb_line_break_holder> {}
+                                                                                                                                                                                              TEXT: "--> jQuery(".pt-v3-year-price-button").click(function(){<!--"
+                                                                                                                                                                                              <et_pb_line_break_holder> {}
+                                                                                                                                                                                                TEXT: "--> jQuery(".pt-v3-year-item").addClass("pt-v3-switch-toggle-item");<!--"
+                                                                                                                                                                                                <et_pb_line_break_holder> {}
+                                                                                                                                                                                                  TEXT: "--> jQuery('.pt-v3-month-item').removeClass('pt-v3-switch-toggle-item');<!--"
+                                                                                                                                                                                                  <et_pb_line_break_holder> {}
+                                                                                                                                                                                                    TEXT: "--> });<!--"
+                                                                                                                                                                                                    <et_pb_line_break_holder> {}
+                                                                                                                                                                                                      TEXT: "-->}); <!--"
+                                                                                                                                                                                                      <et_pb_line_break_holder> {}
+                                                                                                                                                                                                        TEXT: "--> <!--"
+                                                                                                                                                                                                        <et_pb_line_break_holder> {}
+                                                                                                                                                                                                          TEXT: "-->"
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"#209F89"}
+        <et_pb_blurb> {"title":"Manual de marca","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Consolida tu imagen"
+          HTML: </p> <p>Consolida tu imagen</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 200 / entrega 7 días"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>200<span class="pt-v6-custom-pricing-per-month">/ entrega 7 días</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-manual-de-marca-280697","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El paquete incluye:"
+          HTML: </p> <p>El paquete incluye:</p> <p>
+        <et_pb_blurb> {"title":"Todo del Paquete: %22Creación de logotipo%22","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"10 Flyers para Redes: Post e Historia","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Diseño de hoja membretada","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Diseño de tarjetas de presentación","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Creación de portada de Facebook","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Diseño de 1 fondo para zoom","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Diseño de firma de E-mail","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Foto de perfil para Redes","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_blurb> {"title":"Contenido Mensual","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Gerencia Comercial"
+          HTML: </p> <p>Gerencia Comercial</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 250 / mensual"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>250<span class="pt-v6-custom-pricing-per-month">/ mensual</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-contenido-mensual-280698","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El paquete incluye:"
+          HTML: </p> <p>El paquete incluye:</p> <p>
+        <et_pb_blurb> {"title":"12 Post (Imágenes personalizadas)","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"10 Historias (Acondicionado del post)","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"2 Tiktoks / Reels (Grabados o animados)","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"1 Banner Personalizado (Facebook, whatsapp)","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Generación de textos persuasivos","use_icon":"on","icon_color":"#00eab7","header_font_size":"16px","custom_margin":"||10px|-19px|false|false"}
+    <et_pb_row> {"background_color":"gcid-c206024e-1a97-4ece-ab59-f1d0395e0dc2"}
+      <et_pb_column> {}
+    <et_pb_row> {"admin_label":"yearly","module_id":"pt-v3-year-row","module_class":"pt-v3-year-item et_pb_equal_columns pt-v3-column row-width-981","custom_padding":"||50px||false|false"}
+      <et_pb_column> {"module_class":"pt-v3-column","background_color":"#209F89","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <dsm_glitch_text> {"header_font":"|700|||||||","header_text_color":"#FFFFFF","header_font_size":"28px","custom_margin":"48px|35px||35px|false|true"}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"22px","text_orientation":"center","custom_padding":"|35px||35px|false|true"}
+          TEXT: "No dejes que tu competencia se adelante."
+          HTML: </p> <p><span>No dejes que tu competencia se adelante.</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-web-personalizada-280695","button_text":"Cotización a medida","button_alignment":"center","custom_padding":"8px|37px|8px|54px|true|false"}
+        <et_pb_image> {"align":"center","custom_margin":"||0px||false|false"}
+        <et_pb_image> {}
+        <et_pb_image> {"align":"right"}
+        <et_pb_image> {}
+        <et_pb_image> {"align":"right"}
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_blurb> {"title":"Mini web","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Bien para empezar"
+          HTML: </p> <p>Bien para empezar</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 100 / entrega 3 días"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>100<span class="pt-v6-custom-pricing-per-month">/ entrega 3 días</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-miniweb-280699","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El servicio incluye:"
+          HTML: </p> <p>El servicio incluye:</p> <p>
+        <et_pb_blurb> {"title":"Diseño Personalizado:","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Creación de un diseño único y exclusivo para tu mini web, alineado a la identidad visual de tu empresa."
+          HTML: </p> <p>Creación de un diseño único y exclusivo para tu mini web, alineado a la identidad visual de tu empresa.</p> <p>
+        <et_pb_blurb> {"title":"Enlaces a Redes y Contacto:","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Integración de enlaces a redes sociales, WhatsApp, correo, página web, y otras plataformas relevantes."
+          HTML: </p> <p>Integración de enlaces a redes sociales, WhatsApp, correo, página web, y otras plataformas relevantes.</p> <p>
+        <et_pb_blurb> {"title":"Personalización de Colores","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Adaptación de los colores y la tipografía a la imagen corporativa de tu negocio para una experiencia coherente."
+          HTML: </p> <p>Adaptación de los colores y la tipografía a la imagen corporativa de tu negocio para una experiencia coherente.</p> <p>
+        <et_pb_blurb> {"title":"Sección de Servicios o Productos:","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Breve descripción de tus servicios o productos más importantes."
+          HTML: </p> <p>Breve descripción de tus servicios o productos más importantes.</p> <p>
+        <et_pb_blurb> {"title":"Adecuado para Móviles:","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Optimización para dispositivos móviles y fácil visualización desde cualquier navegador."
+          HTML: </p> <p>Optimización para dispositivos móviles y fácil visualización desde cualquier navegador.</p> <p>
+        <et_pb_blurb> {"title":"Único pago","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Incluye Link Genérico y Hosting"
+          HTML: </p> <p>Incluye Link Genérico y Hosting</p> <p>
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"#209F89"}
+        <et_pb_blurb> {"title":"Página Web","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Para consolidados"
+          HTML: </p> <p>Para consolidados</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 300 / entrega 7 días"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>300<span class="pt-v6-custom-pricing-per-month">/ entrega 7 días</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-paginaweb-280700","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El servicio incluye:"
+          HTML: </p> <p>El servicio incluye:</p> <p>
+        <et_pb_blurb> {"title":"Todo lo que necesitas","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Página web de presentación con la información esencial de la empresa."
+          HTML: </p> <p>Página web de presentación con la información esencial de la empresa.</p> <p>
+        <et_pb_blurb> {"title":"Adaptabilidad móvil","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Diseño responsivo adaptable a móviles y tablets."
+          HTML: </p> <p>Diseño responsivo adaptable a móviles y tablets.</p> <p>
+        <et_pb_blurb> {"title":"No pierdas prospectos","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Sección de contacto con formulario y datos de contacto."
+          HTML: </p> <p>Sección de contacto con formulario y datos de contacto.</p> <p>
+        <et_pb_blurb> {"title":"Posicionate como autoridad","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Blog para publicaciones de contenido."
+          HTML: </p> <p>Blog para publicaciones de contenido.</p> <p>
+        <et_pb_blurb> {"title":"Simplemente hermosa","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Creación de estructura visual y diseño de interfaz (UI/UX)."
+          HTML: </p> <p>Creación de estructura visual y diseño de interfaz (UI/UX).</p> <p>
+        <et_pb_blurb> {"title":"Simplemente hermosa","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Creación de estructura visual y diseño de interfaz (UI/UX)."
+          HTML: </p> <p>Creación de estructura visual y diseño de interfaz (UI/UX).</p> <p>
+        <et_pb_blurb> {"title":"No te preocupes de nada","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Configuración de dominio (.com) y hosting (almacenamiento web) por 1 año"
+          HTML: </p> <p>Configuración de dominio (.com) y hosting (almacenamiento web) por 1 año</p> <p>
+        <et_pb_blurb> {"title":"Primero tú, luego la competencia","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Optimización SEO básica para mejorar la visibilidad en motores de búsqueda."
+          HTML: </p> <p>Optimización SEO básica para mejorar la visibilidad en motores de búsqueda.</p> <p>
+        <et_pb_blurb> {"title":"Revisa la actidad en tu Smartphone","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Integración de Google Analytics para monitoreo de visitas y rendimiento."
+          HTML: </p> <p>Integración de Google Analytics para monitoreo de visitas y rendimiento.</p> <p>
+        <et_pb_blurb> {"title":"Administralo tú mismo","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Capacitación básica para autogestión del contenido de la página."
+          HTML: </p> <p>Capacitación básica para autogestión del contenido de la página.</p> <p>
+        <et_pb_blurb> {"title":"🎁 Obsequio","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Un mes de soporte técnico post-entrega."
+          HTML: </p> <p>Un mes de soporte técnico post-entrega.<!-- notionvc: 42769073-3332-456a-8bb7-bb4d811ed21a --></p> <p>
+      <et_pb_column> {"module_class":"pt-v3-button-column pt-v3-column","background_color":"#FFFFFF","custom_padding":"35px|35px|35px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <et_pb_blurb> {"title":"Tienda en línea","use_icon":"on","icon_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","header_font":"|700|||||||","header_font_size":"24px","body_font_size":"16px","body_line_height":"1em","custom_padding":"||10px||false|false"}
+          TEXT: "Sólo si quieres facturar"
+          HTML: </p> <p>Sólo si quieres facturar</p> <p>
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"48px"}
+          TEXT: "$ 400 / entrega 10 días"
+          HTML: </p> <p><span class="pt-v6-custom-pricing-dollar-sign">$</span>400<span class="pt-v6-custom-pricing-per-month">/ entrega 10 días</span></p> <p>
+        <et_pb_button> {"button_url":"https://bliscorp.link/agencia-tiendaonline-280701","button_text":"Comprar ahora","button_alignment":"center","module_class":"pt-v3-button","custom_padding":"10px||10px||true|false","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.15)"}
+        <et_pb_text> {"text_text_color":"#000000","text_font_size":"16px","custom_margin":"50px||||false|false"}
+          TEXT: "El servicio incluye:"
+          HTML: </p> <p>El servicio incluye:</p> <p>
+        <et_pb_blurb> {"title":"Todo de: %22Página web%22 más&#8230;","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+        <et_pb_blurb> {"title":"Pasarela de pago segura","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Incrustamos opciones de pago flexibles para acelerar la venta."
+          HTML: </p> <p>Incrustamos opciones de pago flexibles para acelerar la venta.</p> <p>
+        <et_pb_blurb> {"title":"Control de ventas","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Desde el celular para gestionar los ingresos y el inventario en tiempo real."
+          HTML: </p> <p>Desde el celular para gestionar los ingresos y el inventario en tiempo real.</p> <p>
+        <et_pb_blurb> {"title":"Cargamos tu inventario","use_icon":"on","icon_color":"#00eab7","header_font":"|700|||||||","header_font_size":"16px","body_font_size":"15px","custom_margin":"||10px|-19px|false|false"}
+          TEXT: "Hasta 20 productos (costo adicional de $2 por cada producto extra)."
+          HTML: </p> <p>Hasta 20 productos (costo adicional de $2 por cada producto extra).</p> <p>
+  <et_pb_section> {"admin_label":"Empecemos","background_color":"#edf8ff","background_image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddfhgdsfh.png?_t=1734368456","background_size":"initial","background_position":"bottom_right","custom_margin":"||0px||false|false","custom_padding":"150px||150px||true|false","top_divider_style":"wave","top_divider_color":"#FFFFFF","top_divider_height":"175px","top_divider_flip":"horizontal","bottom_divider_style":"wave","bottom_divider_color":"#000000","bottom_divider_height":"125px"}
+    <et_pb_row> {"admin_label":"12","module_class":"custom-row-width-981","background_size":"initial","background_position":"center_right","custom_padding":"100px||100px||true|false"}
+      <et_pb_column> {}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Sabemos que no se trata sólo de diseñitos"
+          HTML: </p> <p>Sabemos que no se trata sólo de diseñitos</p> <p>
+        <et_pb_text> {"text_text_color":"rgba(144,30,232,0.95)","text_font_size":"56px"}
+          TEXT: "Empecemos a generar ventas!"
+          HTML: </p> <p>Empecemos a generar ventas!</p> <p>
+        <et_pb_text> {"text_text_color":"#a0a0a0","text_font_size":"20px","custom_margin":"||50px||false|false"}
+          TEXT: "Creamos estrategias que te permitan tener mayor volumen de clientes y obviamente de ventas, deja de perder dinero y empecemos ya!"
+          HTML: </p> <p>Creamos estrategias que te permitan tener mayor volumen de clientes y obviamente de ventas, deja de perder dinero y empecemos ya!</p> <p>&nbsp;</p> <p>&nbsp;</p> <p>
+        <et_pb_button> {"button_url":"#","button_text":"Iniciemos","custom_padding":"15px|35px|15px|35px|true|true","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.2)"}
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+  <et_pb_section> {"admin_label":"Herramientas","module_id":"herramientas","background_color":"#000000","custom_padding":"||150px||false|false","bottom_divider_style":"wave"}
+    <et_pb_row> {"admin_label":"13","module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"text_text_color":"#FFFFFF","text_font_size":"20px","text_orientation":"center","custom_margin":"||10px||false|false"}
+          TEXT: "Equipa tu negocio para el éxito."
+          HTML: </p> <p>Equipa tu negocio para el éxito.</p> <p>
+        <et_pb_text> {"custom_margin":"||15px||false|false"}
+          TEXT: "Herramientas poderosas"
+          HTML: </p> <h2>Herramientas poderosas</h2> <p>
+        <et_pb_text> {"text_text_color":"#a0a0a0","text_orientation":"center","custom_margin":"||25px||false|false"}
+          TEXT: "Todo lo que necesitas para llevar tu marca al siguiente nivel. Desde diseño hasta contenido, ofrecemos soluciones integrales para potenciar tu crecim"
+          HTML: </p> <p>Todo lo que necesitas para llevar tu marca al siguiente nivel. Desde diseño hasta contenido, ofrecemos soluciones integrales para potenciar tu crecim</p> <p>
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Creación de Logos","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/pen-tool.png?_t=1734364038","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Diseños únicos que definen la identidad de tu marca."
+          HTML: </p> <p>Diseños únicos que definen la identidad de tu marca.</p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Manual de Marca","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/text-editor.png?_t=1734364072","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Coherencia y profesionalismo para destacar en el mercado."
+          HTML: </p> <p>Coherencia y profesionalismo para destacar en el mercado.</p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Edición de Video","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadasga-agf.png?_t=1734365622","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Contenido visual impactante que conecta con tu audiencia."
+          HTML: </p> <p>Contenido visual impactante que conecta con tu audiencia.</p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Generación de Contenido","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/notebook.png?_t=1734364837","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|17px|50px|17px|true|true"}
+          TEXT: "Publicaciones atractivas que generan interacción."
+          HTML: </p> <p>Publicaciones atractivas que generan interacción.</p> <p>
+    <et_pb_row> {"module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Publicidad Digital","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadadfsadga.png?_t=1734365545","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Estrategias que atraen y retienen a tu público objetivo."
+          HTML: </p> <p>Estrategias que atraen y retienen a tu público objetivo.</p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Diseño Gráfico","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-combinations.png?_t=1734364813","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Creatividad visual que potencia el mensaje de tu marca."
+          HTML: </p> <p>Creatividad visual que potencia el mensaje de tu marca.</p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Mini Webs","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadgfadgafg.png?_t=1734364614","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Soluciones rápidas y efectivas para tu presencia online."
+          HTML: </p> <p><em>Soluciones rápidas y efectivas para tu presencia online.</em></p> <p>
+      <et_pb_column> {}
+        <et_pb_blurb> {"title":"Páginas Web","image":"https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddhfghd.png?_t=1734364714","header_font":"|300|||||||","header_text_align":"center","header_text_color":"rgba(255,255,255,0.84)","header_font_size":"18px","body_text_color":"#9ca5af","body_font_size":"13px","body_line_height":"1.4em","background_color":"#2b2b2b","custom_padding":"50px|25px|50px|25px|true|true"}
+          TEXT: "Sitios optimizados que convierten visitas en clientes."
+          HTML: </p> <p>Sitios optimizados que convierten visitas en clientes.</p> <p>
+    <et_pb_row> {"background_color":"gcid-51025655-7a8e-4033-a8c9-e112e3d25996","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-8ebf9a87-ba2c-4ac0-af4c-d0ba45b603d5","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+    <et_pb_row> {"background_color":"gcid-f3904967-1215-4d02-b82a-f880239cf7db","custom_padding":"0px|0px|0px|0px|true|true"}
+      <et_pb_column> {}
+  <et_pb_section> {"admin_label":"Blog","module_id":"blog"}
+    <et_pb_row> {"admin_label":"14","module_class":"custom-row-width-981"}
+      <et_pb_column> {}
+        <et_pb_text> {"module_class":"line-before-sub-text","text_text_color":"#000000","text_font_size":"20px","custom_margin":"||10px||false|false","custom_padding":"|||65px|false|false"}
+          TEXT: "Desde el blog"
+          HTML: </p> <p><strong>Desde el blog</strong></p> <p>
+        <et_pb_text> {"module_class":"title-gradient"}
+          TEXT: "Nuestros artículos más recientes"
+          HTML: </p> <h2>Nuestros artículos más recientes</h2> <p>
+    <et_pb_row> {"module_class":"custom-row-width-981","custom_padding":"0px||||false|false"}
+      <et_pb_column> {"module_class":"featured-post-overlay","background_color":"#FFFFFF","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}
+        <dsm_blog_carousel> {"hover_enabled":"0","title_text_color":"#5956E9","title_font":"|700|||||||","title_font_size":"22px"}
+      <et_pb_column> {}
+        <et_pb_blog> {"module_class":"kali-blog-list","header_font":"|700|||||||","header_text_color":"#5956E9","header_font_size":"16px","body_font_size":"13px","background_color":"#FFFFFF","custom_margin":"||||false|false","custom_padding":"15px|15px|15px|15px|true|true","hover_enabled":"0","box_shadow_style":"preset1","box_shadow_color":"rgba(0,0,0,0.1)"}

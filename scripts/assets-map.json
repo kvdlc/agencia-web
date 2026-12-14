@@ -1,0 +1,1089 @@
+{
+ "direct": {
+  "hero-ilustracion-3d": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/IMAGEN-PORTADA-3-1.png",
+  "hero-flecha": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow.png",
+  "servicio-fondo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png",
+  "servicio-logo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Creacion-de-logo.png",
+  "servicio-manual-marca": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Manual-de-marca.png",
+  "servicio-video": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Editor-de-video.png",
+  "servicio-contenido": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/generacion-de-contenido.png",
+  "servicio-miniweb": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/mini-web.png",
+  "servicio-pagina-web": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/pagina-web.png",
+  "nube": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/cloud.png",
+  "nivel-ilustracion": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadgthjdkfa.png",
+  "grafico-crecimiento": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/chart-icon-1.png",
+  "campana": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/bell.png",
+  "marca-atlas": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/atlas-logo.png",
+  "marca-dm": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/dm-logo-2.png",
+  "marca-avanti": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/logo-avanti-business-2.png",
+  "marca-diviseo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/divi-seo-logo.png",
+  "marca-vision": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/vision-logo-1.png",
+  "ilustracion-paleta": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-palette.png",
+  "esfera-marte": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/marte.png",
+  "ilustracion-web-design": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/web-design-page.png",
+  "ilustracion-imagenes": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/picture-1.png",
+  "nosotros-wireframe": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/wireframe-1.jpg",
+  "nosotros-ui-movil": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/ui-wireframe-mobile.png",
+  "paso-1": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-1.png",
+  "paso-flecha": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow-steps.png",
+  "paso-2": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-2.png",
+  "paso-3": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/icon-3.png",
+  "fondo-planetas": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/planets-1.png",
+  "testimonio-irene": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-5.png",
+  "testimonio-jose": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer.png",
+  "testimonio-juan": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-6.png",
+  "testimonio-valeria": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-4.png",
+  "testimonio-gabriela": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/461083892_1507365616622199_8526680420156406999_n.jpg",
+  "testimonio-alejandro": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Captura-de-pantalla-2024-12-16-125725.png",
+  "precios-flecha": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow-1-3.png",
+  "precios-promo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/IMAGEN-PORTADA-2.png",
+  "icono-pincel": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/brush-tool-75.png",
+  "icono-grafico": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/chart-icon.png",
+  "icono-rueda": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-wheel-75.png",
+  "icono-lanzamiento": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/website-launch-1-1.png",
+  "cta-fondo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddfhgdsfh.png",
+  "herramienta-logos": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/pen-tool.png",
+  "herramienta-manual": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/text-editor.png",
+  "herramienta-video": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadasga-agf.png",
+  "herramienta-contenido": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/notebook.png",
+  "herramienta-publicidad": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadadfsadga.png",
+  "herramienta-diseno": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-combinations.png",
+  "herramienta-miniwebs": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadgfadgafg.png",
+  "herramienta-paginas-web": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddhfghd.png",
+  "logo-blis": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Logo-blis-creative-1.png",
+  "menu-icono": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/menu-circular.png",
+  "menu-logo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Black-and-Yellow-Creative-Agency-Logo.png",
+  "menu-icono-2": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-2.png",
+  "menu-icono-5": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-5.png",
+  "menu-icono-1": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-1.png",
+  "menu-icono-3": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-3-2.png",
+  "menu-icono-4": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-4.png",
+  "habilidad-equipo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/team-network-60.png",
+  "habilidad-resultados": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/chart-60.png",
+  "habilidad-experiencia": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/experience-60.png",
+  "footer-cubo": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/paint-bucket-1-1.png",
+  "footer-campana": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/bell-1-1.png",
+  "logo-blis-blanco": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Logo-blis-agencia-positivo.png"
+ },
+ "galleries": [
+  {
+   "out": "portafolio-paz-soldan-01",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/1.png",
+   "alt": "1"
+  },
+  {
+   "out": "portafolio-paz-soldan-02",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/3.png",
+   "alt": "3"
+  },
+  {
+   "out": "portafolio-paz-soldan-03",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/5.png",
+   "alt": "5"
+  },
+  {
+   "out": "portafolio-paz-soldan-04",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/6.png",
+   "alt": "6"
+  },
+  {
+   "out": "portafolio-paz-soldan-05",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/7.png",
+   "alt": "7"
+  },
+  {
+   "out": "portafolio-paz-soldan-06",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/8.png",
+   "alt": "8"
+  },
+  {
+   "out": "portafolio-paz-soldan-07",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/9.png",
+   "alt": "9"
+  },
+  {
+   "out": "portafolio-paz-soldan-08",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/10.png",
+   "alt": "10"
+  },
+  {
+   "out": "portafolio-paz-soldan-09",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/11.png",
+   "alt": "11"
+  },
+  {
+   "out": "portafolio-paz-soldan-10",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/12.png",
+   "alt": "12"
+  },
+  {
+   "out": "portafolio-paz-soldan-11",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/13.png",
+   "alt": "13"
+  },
+  {
+   "out": "portafolio-paz-soldan-12",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/14.png",
+   "alt": "14"
+  },
+  {
+   "out": "portafolio-paz-soldan-13",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/15.png",
+   "alt": "15"
+  },
+  {
+   "out": "portafolio-paz-soldan-14",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/16.png",
+   "alt": "16"
+  },
+  {
+   "out": "portafolio-paz-soldan-15",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/17.png",
+   "alt": "17"
+  },
+  {
+   "out": "portafolio-paz-soldan-16",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/18.png",
+   "alt": "18"
+  },
+  {
+   "out": "portafolio-paz-soldan-17",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/19.png",
+   "alt": "19"
+  },
+  {
+   "out": "portafolio-paz-soldan-18",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/20.png",
+   "alt": "20"
+  },
+  {
+   "out": "portafolio-paz-soldan-19",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/21.png",
+   "alt": "21"
+  },
+  {
+   "out": "portafolio-paz-soldan-20",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/22.png",
+   "alt": "22"
+  },
+  {
+   "out": "portafolio-paz-soldan-21",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/23.png",
+   "alt": "23"
+  },
+  {
+   "out": "portafolio-paz-soldan-22",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/24.png",
+   "alt": "24"
+  },
+  {
+   "out": "portafolio-paz-soldan-23",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/25-1.png",
+   "alt": "25"
+  },
+  {
+   "out": "portafolio-paz-soldan-24",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/26.png",
+   "alt": "26"
+  },
+  {
+   "out": "portafolio-paz-soldan-25",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/27.png",
+   "alt": "27"
+  },
+  {
+   "out": "portafolio-paz-soldan-26",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/28.png",
+   "alt": "28"
+  },
+  {
+   "out": "portafolio-paz-soldan-27",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/29.png",
+   "alt": "29"
+  },
+  {
+   "out": "portafolio-paz-soldan-28",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/30.png",
+   "alt": "30"
+  },
+  {
+   "out": "portafolio-paz-soldan-29",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/31.png",
+   "alt": "31"
+  },
+  {
+   "out": "portafolio-paz-soldan-30",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/32.png",
+   "alt": "32"
+  },
+  {
+   "out": "portafolio-paz-soldan-31",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/33.png",
+   "alt": "33"
+  },
+  {
+   "out": "portafolio-petverso-01",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/1-1.png",
+   "alt": "1"
+  },
+  {
+   "out": "portafolio-petverso-02",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/2-1.png",
+   "alt": "2"
+  },
+  {
+   "out": "portafolio-petverso-03",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/3-1.png",
+   "alt": "3"
+  },
+  {
+   "out": "portafolio-petverso-04",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/4-1.png",
+   "alt": "4"
+  },
+  {
+   "out": "portafolio-petverso-05",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/5-1.png",
+   "alt": "5"
+  },
+  {
+   "out": "portafolio-petverso-06",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/6-1.png",
+   "alt": "6"
+  },
+  {
+   "out": "portafolio-petverso-07",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/7-1.png",
+   "alt": "7"
+  },
+  {
+   "out": "portafolio-petverso-08",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/8-1.png",
+   "alt": "8"
+  },
+  {
+   "out": "portafolio-petverso-09",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/9-1.png",
+   "alt": "9"
+  },
+  {
+   "out": "portafolio-petverso-10",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/106.png",
+   "alt": "106"
+  },
+  {
+   "out": "portafolio-petverso-11",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/107.png",
+   "alt": "107"
+  },
+  {
+   "out": "portafolio-petverso-12",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/108.png",
+   "alt": "108"
+  },
+  {
+   "out": "portafolio-petverso-13",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/109.png",
+   "alt": "109"
+  },
+  {
+   "out": "portafolio-petverso-14",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/110.png",
+   "alt": "110"
+  },
+  {
+   "out": "portafolio-petverso-15",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/111-1.png",
+   "alt": "111"
+  },
+  {
+   "out": "portafolio-petverso-16",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/112-1.png",
+   "alt": "112"
+  },
+  {
+   "out": "portafolio-petverso-17",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/113-1.png",
+   "alt": "113"
+  },
+  {
+   "out": "portafolio-petverso-18",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/114.png",
+   "alt": "114"
+  },
+  {
+   "out": "portafolio-petverso-19",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/115.png",
+   "alt": "115"
+  },
+  {
+   "out": "portafolio-petverso-20",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/116-1.png",
+   "alt": "116"
+  },
+  {
+   "out": "portafolio-prisma-motors-01",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/LOGO-1-PRISMA-MOTORS.png",
+   "alt": "LOGO 1 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-02",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/LOGO-2-PRISMA-MOTORS.png",
+   "alt": "LOGO 2 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-03",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/PALETA-DE-COLORES-PRISMA-MOTORS-2.png",
+   "alt": "PALETA DE COLORES PRISMA MOTORS (2)"
+  },
+  {
+   "out": "portafolio-prisma-motors-04",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/ICONOS-SOCIALES-PRISMA-MOTORS-2.png",
+   "alt": "ICONOS SOCIALES PRISMA MOTORS (2)"
+  },
+  {
+   "out": "portafolio-prisma-motors-05",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/TIPOGRAFIA-PRISMA-MOTORS-2.png",
+   "alt": "TIPOGRAFIA PRISMA MOTORS (2)"
+  },
+  {
+   "out": "portafolio-prisma-motors-06",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/ENCUESTA-1-PRISMA-MOTORS.png",
+   "alt": "ENCUESTA 1 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-07",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/ENCUESTA-2-PRISMA-MOTORS.png",
+   "alt": "ENCUESTA 2 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-08",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FIRMA-DE-CORREO-PRISMA-MOTORS-2.png",
+   "alt": "FIRMA DE CORREO PRISMA MOTORS (2)"
+  },
+  {
+   "out": "portafolio-prisma-motors-09",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FLYER-VENTA-1-PRISMA-MOTORS.png",
+   "alt": "FLYER VENTA 1 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-10",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FLYER-VENTA-2-PRISMA-MOTORS.png",
+   "alt": "FLYER VENTA 2 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-11",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FLYER-VENTA-3-PRISMA-MOTORS.png",
+   "alt": "FLYER VENTA 3 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-12",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FRASE-1-PRISMA-MOTORS.png",
+   "alt": "FRASE 1 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-13",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/FRASE-2-PRISMA-MOTORS.png",
+   "alt": "FRASE 2 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-14",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/COMUNICADO-DIGITAL-PRISMA-MOTORS.png",
+   "alt": "COMUNICADO DIGITAL PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-15",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/HOJA-MEMBRETADA-PRISMA-MOTORS.png",
+   "alt": "HOJA MEMBRETADA PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-16",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/LOGO-3-PRISMA-MOTORS.png",
+   "alt": "LOGO 3 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-17",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Mockup-1-PRISMA-MOTORS.png",
+   "alt": "Mockup 1 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-18",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/MOCKUP-2-PRISMA-MOTORS.png",
+   "alt": "MOCKUP 2 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-19",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/MOCKUP-3-PRISMA-MOTORS.png",
+   "alt": "MOCKUP 3 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-20",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/MOCKUP-4-PRISMA-MOTORS.png",
+   "alt": "MOCKUP 4 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-21",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/MOCKUP-5-PRISMA-MOTORS.png",
+   "alt": "MOCKUP 5 PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-22",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/PORTADA-DE-FACEBOOK-PRISMA-MOTORS-2.png",
+   "alt": "PORTADA DE FACEBOOK PRISMA MOTORS (2)"
+  },
+  {
+   "out": "portafolio-prisma-motors-23",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/PORTADA-DE-FACEBOOK-PRISMA-MOTORS.png",
+   "alt": "PORTADA DE FACEBOOK PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-24",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/TARJETA-CON-FOTO-PRISMA-MOTORS.png",
+   "alt": "TARJETA CON FOTO PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-prisma-motors-25",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/TARJETA-SIN-FOTO-PRISMA-MOTORS.png",
+   "alt": "TARJETA SIN FOTO PRISMA MOTORS"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-01",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/11-1.png",
+   "alt": "1(1)"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-02",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/10-1.png",
+   "alt": "10"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-03",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/9-2.png",
+   "alt": "9"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-04",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/8-2.png",
+   "alt": "8"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-05",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/7-2.png",
+   "alt": "7"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-06",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/61.png",
+   "alt": "6(1)"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-07",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/51.png",
+   "alt": "5(1)"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-08",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/41.png",
+   "alt": "4(1)"
+  },
+  {
+   "out": "portafolio-cultivo-vivo-09",
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/31-1.png",
+   "alt": "3(1)"
+  }
+ ],
+ "files": [
+  {
+   "name": "servicio-fondo.webp",
+   "bytes": 5376
+  },
+  {
+   "name": "hero-flecha.webp",
+   "bytes": 790
+  },
+  {
+   "name": "servicio-logo.webp",
+   "bytes": 16404
+  },
+  {
+   "name": "hero-ilustracion-3d.webp",
+   "bytes": 98774
+  },
+  {
+   "name": "servicio-manual-marca.webp",
+   "bytes": 16448
+  },
+  {
+   "name": "servicio-miniweb.webp",
+   "bytes": 10178
+  },
+  {
+   "name": "servicio-video.webp",
+   "bytes": 29466
+  },
+  {
+   "name": "servicio-contenido.webp",
+   "bytes": 29688
+  },
+  {
+   "name": "servicio-pagina-web.webp",
+   "bytes": 25580
+  },
+  {
+   "name": "grafico-crecimiento.webp",
+   "bytes": 6530
+  },
+  {
+   "name": "campana.webp",
+   "bytes": 2780
+  },
+  {
+   "name": "nube.webp",
+   "bytes": 1908
+  },
+  {
+   "name": "marca-atlas.webp",
+   "bytes": 2462
+  },
+  {
+   "name": "marca-dm.webp",
+   "bytes": 1298
+  },
+  {
+   "name": "nivel-ilustracion.webp",
+   "bytes": 35454
+  },
+  {
+   "name": "marca-avanti.webp",
+   "bytes": 1544
+  },
+  {
+   "name": "marca-vision.webp",
+   "bytes": 1158
+  },
+  {
+   "name": "ilustracion-paleta.webp",
+   "bytes": 5510
+  },
+  {
+   "name": "esfera-marte.webp",
+   "bytes": 7732
+  },
+  {
+   "name": "ilustracion-web-design.webp",
+   "bytes": 38688
+  },
+  {
+   "name": "ilustracion-imagenes.webp",
+   "bytes": 4804
+  },
+  {
+   "name": "nosotros-wireframe.webp",
+   "bytes": 13382
+  },
+  {
+   "name": "paso-2.webp",
+   "bytes": 1088
+  },
+  {
+   "name": "nosotros-ui-movil.webp",
+   "bytes": 6814
+  },
+  {
+   "name": "paso-3.webp",
+   "bytes": 1156
+  },
+  {
+   "name": "fondo-planetas.webp",
+   "bytes": 6128
+  },
+  {
+   "name": "paso-flecha.webp",
+   "bytes": 732
+  },
+  {
+   "name": "paso-1.webp",
+   "bytes": 1044
+  },
+  {
+   "name": "testimonio-irene.webp",
+   "bytes": 3818
+  },
+  {
+   "name": "testimonio-jose.webp",
+   "bytes": 4790
+  },
+  {
+   "name": "testimonio-juan.webp",
+   "bytes": 2780
+  },
+  {
+   "name": "testimonio-gabriela.webp",
+   "bytes": 18446
+  },
+  {
+   "name": "testimonio-valeria.webp",
+   "bytes": 3588
+  },
+  {
+   "name": "precios-flecha.webp",
+   "bytes": 636
+  },
+  {
+   "name": "icono-pincel.webp",
+   "bytes": 1934
+  },
+  {
+   "name": "icono-grafico.webp",
+   "bytes": 2064
+  },
+  {
+   "name": "testimonio-alejandro.webp",
+   "bytes": 39076
+  },
+  {
+   "name": "icono-rueda.webp",
+   "bytes": 3008
+  },
+  {
+   "name": "precios-promo.webp",
+   "bytes": 79224
+  },
+  {
+   "name": "icono-lanzamiento.webp",
+   "bytes": 4016
+  },
+  {
+   "name": "herramienta-manual.webp",
+   "bytes": 2998
+  },
+  {
+   "name": "herramienta-logos.webp",
+   "bytes": 3412
+  },
+  {
+   "name": "cta-fondo.webp",
+   "bytes": 103900
+  },
+  {
+   "name": "herramienta-video.webp",
+   "bytes": 5186
+  },
+  {
+   "name": "herramienta-contenido.webp",
+   "bytes": 2570
+  },
+  {
+   "name": "herramienta-publicidad.webp",
+   "bytes": 19658
+  },
+  {
+   "name": "herramienta-diseno.webp",
+   "bytes": 3226
+  },
+  {
+   "name": "herramienta-miniwebs.webp",
+   "bytes": 23680
+  },
+  {
+   "name": "herramienta-paginas-web.webp",
+   "bytes": 4782
+  },
+  {
+   "name": "logo-blis.webp",
+   "bytes": 14280
+  },
+  {
+   "name": "menu-icono.webp",
+   "bytes": 4108
+  },
+  {
+   "name": "menu-logo.webp",
+   "bytes": 16022
+  },
+  {
+   "name": "menu-icono-2.webp",
+   "bytes": 998
+  },
+  {
+   "name": "menu-icono-5.webp",
+   "bytes": 944
+  },
+  {
+   "name": "menu-icono-1.webp",
+   "bytes": 988
+  },
+  {
+   "name": "menu-icono-3.webp",
+   "bytes": 934
+  },
+  {
+   "name": "habilidad-equipo.webp",
+   "bytes": 2094
+  },
+  {
+   "name": "menu-icono-4.webp",
+   "bytes": 958
+  },
+  {
+   "name": "habilidad-resultados.webp",
+   "bytes": 1096
+  },
+  {
+   "name": "habilidad-experiencia.webp",
+   "bytes": 3110
+  },
+  {
+   "name": "footer-cubo.webp",
+   "bytes": 2422
+  },
+  {
+   "name": "footer-campana.webp",
+   "bytes": 2780
+  },
+  {
+   "name": "logo-blis-blanco.webp",
+   "bytes": 18720
+  },
+  {
+   "name": "portafolio-paz-soldan-01.webp",
+   "bytes": 32036
+  },
+  {
+   "name": "portafolio-paz-soldan-02.webp",
+   "bytes": 37470
+  },
+  {
+   "name": "portafolio-paz-soldan-03.webp",
+   "bytes": 52820
+  },
+  {
+   "name": "portafolio-paz-soldan-04.webp",
+   "bytes": 39074
+  },
+  {
+   "name": "portafolio-paz-soldan-06.webp",
+   "bytes": 30012
+  },
+  {
+   "name": "portafolio-paz-soldan-05.webp",
+   "bytes": 38324
+  },
+  {
+   "name": "portafolio-paz-soldan-10.webp",
+   "bytes": 21476
+  },
+  {
+   "name": "portafolio-paz-soldan-09.webp",
+   "bytes": 48538
+  },
+  {
+   "name": "portafolio-paz-soldan-07.webp",
+   "bytes": 42560
+  },
+  {
+   "name": "portafolio-paz-soldan-08.webp",
+   "bytes": 34774
+  },
+  {
+   "name": "portafolio-paz-soldan-13.webp",
+   "bytes": 44046
+  },
+  {
+   "name": "portafolio-paz-soldan-11.webp",
+   "bytes": 36230
+  },
+  {
+   "name": "portafolio-paz-soldan-14.webp",
+   "bytes": 41034
+  },
+  {
+   "name": "portafolio-paz-soldan-12.webp",
+   "bytes": 38356
+  },
+  {
+   "name": "portafolio-paz-soldan-15.webp",
+   "bytes": 33956
+  },
+  {
+   "name": "portafolio-paz-soldan-16.webp",
+   "bytes": 41992
+  },
+  {
+   "name": "portafolio-paz-soldan-17.webp",
+   "bytes": 44214
+  },
+  {
+   "name": "portafolio-paz-soldan-19.webp",
+   "bytes": 15000
+  },
+  {
+   "name": "portafolio-paz-soldan-18.webp",
+   "bytes": 41566
+  },
+  {
+   "name": "portafolio-paz-soldan-20.webp",
+   "bytes": 41598
+  },
+  {
+   "name": "portafolio-paz-soldan-21.webp",
+   "bytes": 48584
+  },
+  {
+   "name": "portafolio-paz-soldan-22.webp",
+   "bytes": 42410
+  },
+  {
+   "name": "portafolio-paz-soldan-23.webp",
+   "bytes": 47206
+  },
+  {
+   "name": "portafolio-paz-soldan-24.webp",
+   "bytes": 41860
+  },
+  {
+   "name": "portafolio-paz-soldan-25.webp",
+   "bytes": 45238
+  },
+  {
+   "name": "portafolio-paz-soldan-26.webp",
+   "bytes": 51936
+  },
+  {
+   "name": "portafolio-paz-soldan-29.webp",
+   "bytes": 41284
+  },
+  {
+   "name": "portafolio-paz-soldan-28.webp",
+   "bytes": 49082
+  },
+  {
+   "name": "portafolio-paz-soldan-27.webp",
+   "bytes": 50294
+  },
+  {
+   "name": "portafolio-paz-soldan-30.webp",
+   "bytes": 49258
+  },
+  {
+   "name": "portafolio-paz-soldan-31.webp",
+   "bytes": 68660
+  },
+  {
+   "name": "portafolio-petverso-01.webp",
+   "bytes": 17104
+  },
+  {
+   "name": "portafolio-petverso-02.webp",
+   "bytes": 37444
+  },
+  {
+   "name": "portafolio-petverso-04.webp",
+   "bytes": 39166
+  },
+  {
+   "name": "portafolio-petverso-06.webp",
+   "bytes": 50922
+  },
+  {
+   "name": "portafolio-petverso-05.webp",
+   "bytes": 47050
+  },
+  {
+   "name": "portafolio-petverso-03.webp",
+   "bytes": 43046
+  },
+  {
+   "name": "portafolio-petverso-07.webp",
+   "bytes": 38100
+  },
+  {
+   "name": "portafolio-petverso-09.webp",
+   "bytes": 49868
+  },
+  {
+   "name": "portafolio-petverso-11.webp",
+   "bytes": 38504
+  },
+  {
+   "name": "portafolio-petverso-10.webp",
+   "bytes": 54018
+  },
+  {
+   "name": "portafolio-petverso-08.webp",
+   "bytes": 50240
+  },
+  {
+   "name": "portafolio-petverso-12.webp",
+   "bytes": 40216
+  },
+  {
+   "name": "portafolio-petverso-14.webp",
+   "bytes": 37000
+  },
+  {
+   "name": "portafolio-petverso-15.webp",
+   "bytes": 32634
+  },
+  {
+   "name": "portafolio-petverso-13.webp",
+   "bytes": 50640
+  },
+  {
+   "name": "portafolio-petverso-16.webp",
+   "bytes": 53258
+  },
+  {
+   "name": "portafolio-petverso-17.webp",
+   "bytes": 44702
+  },
+  {
+   "name": "portafolio-petverso-19.webp",
+   "bytes": 50484
+  },
+  {
+   "name": "portafolio-petverso-18.webp",
+   "bytes": 44262
+  },
+  {
+   "name": "portafolio-petverso-20.webp",
+   "bytes": 45122
+  },
+  {
+   "name": "portafolio-prisma-motors-01.webp",
+   "bytes": 11074
+  },
+  {
+   "name": "portafolio-prisma-motors-03.webp",
+   "bytes": 26730
+  },
+  {
+   "name": "portafolio-prisma-motors-02.webp",
+   "bytes": 10300
+  },
+  {
+   "name": "portafolio-prisma-motors-05.webp",
+   "bytes": 16834
+  },
+  {
+   "name": "portafolio-prisma-motors-07.webp",
+   "bytes": 21808
+  },
+  {
+   "name": "portafolio-prisma-motors-04.webp",
+   "bytes": 46026
+  },
+  {
+   "name": "portafolio-prisma-motors-06.webp",
+   "bytes": 23846
+  },
+  {
+   "name": "portafolio-prisma-motors-09.webp",
+   "bytes": 30076
+  },
+  {
+   "name": "portafolio-prisma-motors-08.webp",
+   "bytes": 28474
+  },
+  {
+   "name": "portafolio-prisma-motors-11.webp",
+   "bytes": 31466
+  },
+  {
+   "name": "portafolio-prisma-motors-12.webp",
+   "bytes": 27744
+  },
+  {
+   "name": "portafolio-prisma-motors-10.webp",
+   "bytes": 34006
+  },
+  {
+   "name": "portafolio-prisma-motors-14.webp",
+   "bytes": 20808
+  },
+  {
+   "name": "portafolio-prisma-motors-15.webp",
+   "bytes": 20386
+  },
+  {
+   "name": "portafolio-prisma-motors-13.webp",
+   "bytes": 52056
+  },
+  {
+   "name": "portafolio-prisma-motors-16.webp",
+   "bytes": 10050
+  },
+  {
+   "name": "portafolio-prisma-motors-17.webp",
+   "bytes": 21250
+  },
+  {
+   "name": "portafolio-prisma-motors-18.webp",
+   "bytes": 17962
+  },
+  {
+   "name": "portafolio-prisma-motors-19.webp",
+   "bytes": 22346
+  },
+  {
+   "name": "portafolio-prisma-motors-21.webp",
+   "bytes": 18112
+  },
+  {
+   "name": "portafolio-prisma-motors-22.webp",
+   "bytes": 26254
+  },
+  {
+   "name": "portafolio-prisma-motors-24.webp",
+   "bytes": 20954
+  },
+  {
+   "name": "portafolio-prisma-motors-25.webp",
+   "bytes": 21716
+  },
+  {
+   "name": "portafolio-prisma-motors-23.webp",
+   "bytes": 32698
+  },
+  {
+   "name": "portafolio-prisma-motors-20.webp",
+   "bytes": 50420
+  },
+  {
+   "name": "portafolio-cultivo-vivo-01.webp",
+   "bytes": 32078
+  },
+  {
+   "name": "portafolio-cultivo-vivo-02.webp",
+   "bytes": 59966
+  },
+  {
+   "name": "portafolio-cultivo-vivo-03.webp",
+   "bytes": 99398
+  },
+  {
+   "name": "portafolio-cultivo-vivo-04.webp",
+   "bytes": 40652
+  },
+  {
+   "name": "portafolio-cultivo-vivo-07.webp",
+   "bytes": 36970
+  },
+  {
+   "name": "portafolio-cultivo-vivo-06.webp",
+   "bytes": 33054
+  },
+  {
+   "name": "portafolio-cultivo-vivo-08.webp",
+   "bytes": 36766
+  },
+  {
+   "name": "portafolio-cultivo-vivo-05.webp",
+   "bytes": 66800
+  },
+  {
+   "name": "portafolio-cultivo-vivo-09.webp",
+   "bytes": 37924
+  }
+ ]
+}

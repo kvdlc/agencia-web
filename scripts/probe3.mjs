@@ -1,0 +1,11 @@
+import { openPage, goto, evaluate, setViewport } from './cdp.mjs';
+import fs from 'node:fs';
+const URL='https://agencia.blis-corp.com/';
+const { c } = await openPage(URL);
+await setViewport(c, 1440, 900);
+await goto(c, URL);
+const html = await evaluate(c, `document.documentElement.outerHTML`);
+fs.writeFileSync('/tmp/live.html', html);
+console.log('len', html.length);
+console.log(await evaluate(c, `JSON.stringify({img: (document.body.innerHTML.match(/dsm_image_carousel/g)||[]).length, sw:(document.body.innerHTML.match(/swiper/g)||[]).length, nota:(document.body.innerHTML.match(/dsm_text_notation/g)||[]).length})`));
+process.exit(0);

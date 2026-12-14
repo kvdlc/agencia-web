@@ -1,0 +1,10 @@
+import { openPage, goto, evaluate, setViewport, listTabs } from './cdp.mjs';
+console.log((await listTabs()).filter(t=>t.type==='page').map(t=>t.id+' '+t.url));
+const URL='https://agencia.blis-corp.com/';
+const { c, tab } = await openPage(URL);
+console.log('using', tab.id, tab.url);
+await setViewport(c, 1440, 900);
+await goto(c, URL);
+const r = await evaluate(c, `JSON.stringify({href:location.href, n:document.querySelectorAll('[class*="dsm_"]').length, n2:document.querySelectorAll('.dsm_image_carousel').length, sec:document.querySelectorAll('[class*="et_pb_section"]').length, hasPage: !!document.querySelector('#page-container')})`);
+console.log(r);
+process.exit(0);

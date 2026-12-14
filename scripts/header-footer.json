@@ -1,0 +1,467 @@
+{
+ "header": {
+  "bg": "rgba(0, 0, 0, 0)",
+  "rows": [
+   {
+    "cls": "et_pb_row et_pb_row_0_tb_header top-bar-row et_pb_equal_columns et_pb_gutters1",
+    "text": " +507 6798 3563  hola@blis-corp.com COTIZACIÓN",
+    "imgs": [
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d949201ef2-bandera%20espa%C3%B1ol.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9493b343b-bandera%20ingles.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9489c6f5a-bandera%20francia.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9499b9119-bandera%20brasil.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     }
+    ],
+    "links": [
+     {
+      "t": "COTIZACIÓN",
+      "h": "https://agencia.blis-corp.com/#precios"
+     }
+    ],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_1_tb_header",
+    "text": "",
+    "imgs": [
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Logo-blis-creative-1-e1734578281677.png",
+      "alt": "Logo blis creative",
+      "w": 739,
+      "h": 323
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/menu-circular.png",
+      "alt": "menu circular",
+      "w": 221,
+      "h": 221
+     }
+    ],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_2_tb_header slide-in-row custom-scroll-bar et_pb_equal_columns two_bg lazy entered applied",
+    "text": " ¿Cómo te ayudamos hoy? Inicio Iniciemos el recorrido Nuestros Servicios Servicios pensados específicamente para ti ¿Por qué nosotros? Es muy simple, descúbrelo por ti mismo Nuestro Portafolio Mira alguno de nuestros trabajos realizados Precios Precios competitivos para que no la pienses más Blog y Noticias Información relevante sobre emprendimiento Contáctanos",
+    "imgs": [
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d949201ef2-bandera%20espa%C3%B1ol.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9493b343b-bandera%20ingles.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9489c6f5a-bandera%20francia.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/675d9499b9119-bandera%20brasil.png",
+      "alt": "",
+      "w": 459,
+      "h": 459
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Black-and-Yellow-Creative-Agency-Logo.png",
+      "alt": "Black and Yellow Creative Agency Logo",
+      "w": 380,
+      "h": 383
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-2.png",
+      "alt": "slide in icon 2",
+      "w": 55,
+      "h": 55
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-5.png",
+      "alt": "slide in icon 5",
+      "w": 55,
+      "h": 55
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-1.png",
+      "alt": "slide in icon 1",
+      "w": 55,
+      "h": 55
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-3-2.png",
+      "alt": "slide in icon 3 2",
+      "w": 55,
+      "h": 55
+     },
+     {
+      "src": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/slide-in-icon-4.png",
+      "alt": "slide in icon 4",
+      "w": 55,
+      "h": 55
+     }
+    ],
+    "links": [
+     {
+      "t": "",
+      "h": "https://agencia.blis-corp.com/#close"
+     },
+     {
+      "t": "Contáctanos",
+      "h": "https://bliscorp.link/agencia-central-280702"
+     }
+    ],
+    "color": "rgba(255, 255, 255, 0.96)"
+   }
+  ]
+ },
+ "footer": {
+  "bg": "rgba(0, 0, 0, 0)",
+  "rows": [
+   {
+    "cls": "et_pb_row et_pb_row_0_tb_footer custom-row-width-981 et_animated et_pb_equal_columns",
+    "text": "Web design 🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en Google 🌐 Pagina Web, SEO 🌟 Guía Completa de SEO: Estrategias Efectivas para Mejorar tu Posicionamiento en Google 🚀 Pagina Web, SEO 🛠️ Cómo elegir la mejor plataforma para tu página web: WordPress, Wix o Shopify Pagina Web 💵 E-commerce: Pasos clave para lanzar una tienda online exitosa Pagina Web Marketing 🌟 Cómo Destacar Tu Marca en un Mercado Saturado: Estrategias Efectivas para el Éxito 🌟 Branding, Publicidad 🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en Google 🌐 Pagina Web, SEO 🎥 Cómo Crear Videos Atractivos que Captan la Atención de tu Audiencia 📈 Publicidad, Videos 🌈 Cómo Elegir la Paleta de Colores Perfecta para tu Marca y Aumentar tu Reconocimiento 🌟",
+    "imgs": [
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en Google 🌐",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌟 Guía Completa de SEO: Estrategias Efectivas para Mejorar tu Posicionamiento en Google 🚀",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🛠️ Cómo elegir la mejor plataforma para tu página web: WordPress, Wix o Shopify",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "💵 E-commerce: Pasos clave para lanzar una tienda online exitosa",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌟 Cómo Destacar Tu Marca en un Mercado Saturado: Estrategias Efectivas para el Éxito 🌟",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en Google 🌐",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🎥 Cómo Crear Videos Atractivos que Captan la Atención de tu Audiencia 📈",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌈 Cómo Elegir la Paleta de Colores Perfecta para tu Marca y Aumentar tu Reconocimiento 🌟",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌟 Cómo Destacar Tu Marca en un Mercado Saturado: Estrategias Efectivas para el Éxito 🌟",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌈 Cómo Elegir la Paleta de Colores Perfecta para tu Marca y Aumentar tu Reconocimiento 🌟",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌟 «Estrategias de Branding Efectivas: Claves para el Éxito Empresarial en Cualquier Tiempo» 🌟",
+      "w": 240,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201080%20675%22%3E%3C/svg%3E",
+      "alt": "🌟 Estrategias Efectivas para Fortalecer la Relación entre Marca y Fidelización de Clientes 🌟",
+      "w": 240,
+      "h": 150
+     }
+    ],
+    "links": [
+     {
+      "t": "🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en G",
+      "h": "https://agencia.blis-corp.com/%f0%9f%9a%80-mejora-tu-seo-como-la-velocidad-de-carga-web-impacta-tu-posicionamiento-en-google-%f0%9f%8c%90/"
+     },
+     {
+      "t": "Pagina Web",
+      "h": "https://agencia.blis-corp.com/category/pagina-web/"
+     },
+     {
+      "t": "SEO",
+      "h": "https://agencia.blis-corp.com/category/seo/"
+     },
+     {
+      "t": "🌟 Guía Completa de SEO: Estrategias Efectivas para Mejorar tu Posicionamiento e",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%9f-guia-completa-de-seo-estrategias-efectivas-para-mejorar-tu-posicionamiento-en-google-%f0%9f%9a%80/"
+     },
+     {
+      "t": "Pagina Web",
+      "h": "https://agencia.blis-corp.com/category/pagina-web/"
+     },
+     {
+      "t": "SEO",
+      "h": "https://agencia.blis-corp.com/category/seo/"
+     },
+     {
+      "t": "🛠️ Cómo elegir la mejor plataforma para tu página web: WordPress, Wix o Shopify",
+      "h": "https://agencia.blis-corp.com/%f0%9f%9b%a0%ef%b8%8f-como-elegir-la-mejor-plataforma-para-tu-pagina-web-wordpress-wix-o-shopify/"
+     },
+     {
+      "t": "Pagina Web",
+      "h": "https://agencia.blis-corp.com/category/pagina-web/"
+     },
+     {
+      "t": "💵 E-commerce: Pasos clave para lanzar una tienda online exitosa",
+      "h": "https://agencia.blis-corp.com/%f0%9f%92%b5-e-commerce-pasos-clave-para-lanzar-una-tienda-online-exitosa/"
+     },
+     {
+      "t": "Pagina Web",
+      "h": "https://agencia.blis-corp.com/category/pagina-web/"
+     },
+     {
+      "t": "🌟 Cómo Destacar Tu Marca en un Mercado Saturado: Estrategias Efectivas para el ",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%9f-como-destacar-tu-marca-en-un-mercado-saturado-estrategias-efectivas-para-el-exito-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "🚀 Mejora tu SEO: Cómo la Velocidad de Carga Web Impacta tu Posicionamiento en G",
+      "h": "https://agencia.blis-corp.com/%f0%9f%9a%80-mejora-tu-seo-como-la-velocidad-de-carga-web-impacta-tu-posicionamiento-en-google-%f0%9f%8c%90/"
+     },
+     {
+      "t": "Pagina Web",
+      "h": "https://agencia.blis-corp.com/category/pagina-web/"
+     },
+     {
+      "t": "SEO",
+      "h": "https://agencia.blis-corp.com/category/seo/"
+     },
+     {
+      "t": "🎥 Cómo Crear Videos Atractivos que Captan la Atención de tu Audiencia 📈",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8e%a5-como-crear-videos-atractivos-que-captan-la-atencion-de-tu-audiencia-%f0%9f%93%88/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "Videos",
+      "h": "https://agencia.blis-corp.com/category/videos/"
+     },
+     {
+      "t": "🌈 Cómo Elegir la Paleta de Colores Perfecta para tu Marca y Aumentar tu Reconoc",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%88-como-elegir-la-paleta-de-colores-perfecta-para-tu-marca-y-aumentar-tu-reconocimiento-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "🌟 Cómo Destacar Tu Marca en un Mercado Saturado: Estrategias Efectivas para el ",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%9f-como-destacar-tu-marca-en-un-mercado-saturado-estrategias-efectivas-para-el-exito-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "🌈 Cómo Elegir la Paleta de Colores Perfecta para tu Marca y Aumentar tu Reconoc",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%88-como-elegir-la-paleta-de-colores-perfecta-para-tu-marca-y-aumentar-tu-reconocimiento-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "🌟 «Estrategias de Branding Efectivas: Claves para el Éxito Empresarial en Cualq",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%9f-estrategias-de-branding-efectivas-claves-para-el-exito-empresarial-en-cualquier-tiempo-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     },
+     {
+      "t": "🌟 Estrategias Efectivas para Fortalecer la Relación entre Marca y Fidelización ",
+      "h": "https://agencia.blis-corp.com/%f0%9f%8c%9f-estrategias-efectivas-para-fortalecer-la-relacion-entre-marca-y-fidelizacion-de-clientes-%f0%9f%8c%9f/"
+     },
+     {
+      "t": "Branding",
+      "h": "https://agencia.blis-corp.com/category/branding/"
+     },
+     {
+      "t": "Publicidad",
+      "h": "https://agencia.blis-corp.com/category/publicidad/"
+     }
+    ],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_1_tb_footer custom-row-1300 custom-row-width-981",
+    "text": "Conversemos Creamos soluciones personalizadas para que tu negocio destaque y genere ingresos. Equipo de los mejores expertos digitales Creamos estrategias que transforman negocios en éxitos. Nos enfocamos en los mejores resultados Soluciones personalizadas para maximizar tus ingresos. 10 años de experiencia Innovación y profesionalismo respaldan cada proyecto. Juntos lograremos que tu visión se convierta en resultados reales. Tu nombre: Correo electrónico: Celular: Asunto: Tu mensaje: (opcional)",
+    "imgs": [
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2060%2060%22%3E%3C/svg%3E",
+      "alt": "team network 60",
+      "w": 150,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2060%2060%22%3E%3C/svg%3E",
+      "alt": "chart 60",
+      "w": 150,
+      "h": 150
+     },
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2060%2060%22%3E%3C/svg%3E",
+      "alt": "experience 60",
+      "w": 150,
+      "h": 150
+     }
+    ],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_2_tb_footer et_animated",
+    "text": "",
+    "imgs": [],
+    "links": [],
+    "color": "rgb(251, 231, 113)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_3_tb_footer et_animated",
+    "text": "",
+    "imgs": [],
+    "links": [],
+    "color": "rgb(169, 241, 252)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_4_tb_footer",
+    "text": "",
+    "imgs": [
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22%3E%3C/svg%3E",
+      "alt": "paint bucket 1 1",
+      "w": 150,
+      "h": 150
+     }
+    ],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_5_tb_footer et_animated",
+    "text": "",
+    "imgs": [
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20175%20175%22%3E%3C/svg%3E",
+      "alt": "bell (1)",
+      "w": 150,
+      "h": 150
+     }
+    ],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_6_tb_footer",
+    "text": "En Blis Agencia Creativa nos dedicamos a ofrecer soluciones innovadoras y personalizadas para ayudarte a alcanzar tus metas. Nuestro compromiso es garantizar calidad, confianza y resultados en todo lo que hacemos. ¡Gracias por acompañarnos en este viaje!",
+    "imgs": [
+     {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20593%20256%22%3E%3C/svg%3E",
+      "alt": "Logo blis agencia positivo",
+      "w": 300,
+      "h": 130
+     }
+    ],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_7_tb_footer",
+    "text": "| Perú | Ecuador | Panamá | Estados Unidos |",
+    "imgs": [],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_8_tb_footer",
+    "text": "",
+    "imgs": [],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   },
+   {
+    "cls": "et_pb_row et_pb_row_9_tb_footer",
+    "text": "© Blis Corp 2025 | Todos los derechos reservaos | Política de privacidad | Términos y condiciones |",
+    "imgs": [],
+    "links": [],
+    "color": "rgba(255, 255, 255, 0)"
+   }
+  ]
+ },
+ "bodyFont": "Montserrat, Helvetica, Arial, Lucida, sans-serif"
+}

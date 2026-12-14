@@ -1,0 +1,15 @@
+import { openPage, goto, evaluate, setViewport, sleep } from './cdp.mjs';
+import fs from 'node:fs';
+const { c } = await openPage('http://10.0.1.25:3008/');
+await setViewport(c, 1440, 1000);
+await goto(c, 'http://10.0.1.25:3008/');
+await sleep(1500);
+await evaluate(c, `document.querySelector('button[aria-label="Abrir menú"]').click()`);
+await sleep(700);
+console.log(await evaluate(c, `JSON.stringify({abierto: document.querySelector('#menu-lateral').dataset.abierto, x: Math.round(document.querySelector('#menu-lateral').getBoundingClientRect().right), links: document.querySelectorAll('#menu-lateral nav a').length})`));
+const r = await c.send('Page.captureScreenshot', { format: 'jpeg', quality: 80 });
+fs.writeFileSync('/workspace/agencia-web/capturas/menu-abierto.jpg', Buffer.from(r.data, 'base64'));
+await evaluate(c, `document.querySelector('button[aria-label="Cerrar menú"]').click()`);
+await sleep(500);
+console.log(await evaluate(c, `document.querySelector('#menu-lateral').dataset.abierto`));
+process.exit(0);

@@ -1,0 +1,549 @@
+{
+ "images": [
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/IMAGEN-PORTADA-3-1.png?_t=1734330311",
+   "alt": "IMAGEN PORTADA 3",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow.png",
+   "alt": "arrow",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/bg-services-4.png",
+   "alt": "",
+   "kind": "et_pb_column",
+   "attr": "background_image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Creacion-de-logo.png?_t=1734260612",
+   "alt": "Creacion de logo",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Manual-de-marca.png?_t=1734260641",
+   "alt": "Manual de marca",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Editor-de-video.png?_t=1734260746",
+   "alt": "Editor de video",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/generacion-de-contenido.png?_t=1734261255",
+   "alt": "generacion de contenido",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/mini-web.png?_t=1734261286",
+   "alt": "mini web",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/pagina-web.png?_t=1734261304",
+   "alt": "pagina web",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/cloud.png?_t=1734261366",
+   "alt": "cloud",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadgthjdkfa.png?_t=1734372356",
+   "alt": "Brochure Blis Corp Publicidadgthjdkfa",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/mobile-app-2-480&#215;890-1.png?_t=1734261835",
+   "alt": "mobile app 2 480&#215;890 (1)",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/mobile-app-3-1-480&#215;892-1.png?_t=1734261854",
+   "alt": "mobile app 3 1 480&#215;892",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/chart-icon-1.png?_t=1734261892",
+   "alt": "chart icon 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/bell.png?_t=1734262102",
+   "alt": "bell",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/mobile-app-2-480&#215;890-2.png?_t=1734261871",
+   "alt": "mobile app 2 480&#215;890",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/atlas-logo.png?_t=1734262820",
+   "alt": "atlas logo",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/dm-logo-2.png?_t=1734262844",
+   "alt": "dm logo 2",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/logo-avanti-business-2.png?_t=1734262858",
+   "alt": "logo avanti business 2",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/divi-seo-logo.png?_t=1734262872",
+   "alt": "divi seo logo",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/vision-logo-1.png?_t=1734262893",
+   "alt": "vision logo 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-palette.png?_t=1734263109",
+   "alt": "color palette",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/marte.png?_t=1734290238",
+   "alt": "marte",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/web-design-page.png?_t=1734263079",
+   "alt": "web design page",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/picture-1.png?_t=1734263126",
+   "alt": "picture 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/cloud.png?_t=1734263043",
+   "alt": "cloud",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/cloud.png?_t=1734263026",
+   "alt": "cloud",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/wireframe-1.jpg?_t=1734263724",
+   "alt": "wireframe 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/ui-wireframe-mobile.png?_t=1734263685",
+   "alt": "ui wireframe mobile",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/cloud.png?_t=1734264464",
+   "alt": "cloud",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-1.png?_t=1734264956",
+   "alt": "step 1",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow-steps.png",
+   "alt": "arrow-steps",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/step-2.png?_t=1734265023",
+   "alt": "step 2",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/icon-3.png?_t=1734265074",
+   "alt": "icon 3.",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/planets-1.png",
+   "alt": "",
+   "kind": "et_pb_column",
+   "attr": "background_image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/rocket-383&#215;700-1.png?_t=1734263881",
+   "alt": "rocket 383&#215;700 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-5.png?_t=1734368970",
+   "alt": "customer 5",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer.png?_t=1734368996",
+   "alt": "customer",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-6.png?_t=1734369025",
+   "alt": "customer 6",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/customer-4.png?_t=1734369043",
+   "alt": "customer 4",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/461083892_1507365616622199_8526680420156406999_n.jpg?_t=1734371435",
+   "alt": "461083892 1507365616622199 8526680420156406999 n",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Captura-de-pantalla-2024-12-16-125725.png?_t=1734371881",
+   "alt": "Captura de pantalla 2024 12 16 125725",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/arrow-1-3.png",
+   "alt": "arrow-1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/IMAGEN-PORTADA-2.png?_t=1734489709",
+   "alt": "IMAGEN PORTADA 2",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/brush-tool-75.png?_t=1734480880",
+   "alt": "brush tool 75",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/chart-icon.png?_t=1734480925",
+   "alt": "chart icon",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-wheel-75.png?_t=1734481592",
+   "alt": "color wheel 75",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/paint-bucket-75&#215;94-1.png?_t=1734481030",
+   "alt": "paint bucket 75&#215;94 1",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/website-launch-1-1.png?_t=1734480839",
+   "alt": "website launch (1)",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-wheel-75.png?_t=1734481677",
+   "alt": "color wheel 75",
+   "kind": "et_pb_image",
+   "attr": "src"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddfhgdsfh.png?_t=1734368456",
+   "alt": "",
+   "kind": "et_pb_section",
+   "attr": "background_image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/pen-tool.png?_t=1734364038",
+   "alt": "pen tool",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/text-editor.png?_t=1734364072",
+   "alt": "text editor",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadasga-agf.png?_t=1734365622",
+   "alt": "Brochure Blis Corp Publicidadasga agf",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/notebook.png?_t=1734364837",
+   "alt": "notebook",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadadfsadga.png?_t=1734365545",
+   "alt": "Brochure Blis Corp Publicidadadfsadga",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/color-combinations.png?_t=1734364813",
+   "alt": "color combinations",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidadgfadgafg.png?_t=1734364614",
+   "alt": "Brochure Blis Corp Publicidadgfadgafg",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  },
+  {
+   "url": "https://agencia.blis-corp.com/wp-content/uploads/2024/12/Brochure-Blis-Corp-Publicidaddhfghd.png?_t=1734364714",
+   "alt": "Brochure Blis Corp Publicidaddhfghd",
+   "kind": "et_pb_blurb",
+   "attr": "image"
+  }
+ ],
+ "galleries": [
+  {
+   "ids": [
+    "23364619",
+    "23364621",
+    "23364623",
+    "23364624",
+    "23364625",
+    "23364626",
+    "23364627",
+    "23364628",
+    "23364629",
+    "23364630",
+    "23364631",
+    "23364632",
+    "23364633",
+    "23364634",
+    "23364635",
+    "23364636",
+    "23364637",
+    "23364638",
+    "23364639",
+    "23364640",
+    "23364641",
+    "23364642",
+    "23364643",
+    "23364644",
+    "23364645",
+    "23364646",
+    "23364647",
+    "23364648",
+    "23364649",
+    "23364650",
+    "23364651"
+   ],
+   "count": 31,
+   "attrs": {
+    "gallery_ids": "23364619,23364621,23364623,23364624,23364625,23364626,23364627,23364628,23364629,23364630,23364631,23364632,23364633,23364634,23364635,23364636,23364637,23364638,23364639,23364640,23364641,23364642,23364643,23364644,23364645,23364646,23364647,23364648,23364649,23364650,23364651",
+    "lazyload": "on",
+    "centered_slides": "on",
+    "speed": "2000",
+    "autoplay_speed": "0",
+    "autoplay_viewport": "100%",
+    "space_between": "5",
+    "infinite_smooth_scrolling": "on",
+    "arrow_position": "inside",
+    "touch_move": "on",
+    "arrow_color": "#FFFFFF",
+    "arrow_background_color": "#5956E9",
+    "dots_inactive_color": "#5956E9",
+    "_builder_version": "4.27.4",
+    "_module_preset": "default",
+    "border_radii_arrow": "on|30px|30px|30px|30px",
+    "border_radii_thumbnails_inactive_image": "on|20px|20px|20px|20px",
+    "border_radii_thumbnails_active_image": "on|20px|20px|20px|20px",
+    "global_colors_info": "{}"
+   }
+  },
+  {
+   "ids": [
+    "23364656",
+    "23364657",
+    "23364658",
+    "23364659",
+    "23364660",
+    "23364661",
+    "23364662",
+    "23364663",
+    "23364664",
+    "23364665",
+    "23364666",
+    "23364667",
+    "23364668",
+    "23364669",
+    "23364670",
+    "23364671",
+    "23364672",
+    "23364673",
+    "23364674",
+    "23364675"
+   ],
+   "count": 20,
+   "attrs": {
+    "gallery_ids": "23364656,23364657,23364658,23364659,23364660,23364661,23364662,23364663,23364664,23364665,23364666,23364667,23364668,23364669,23364670,23364671,23364672,23364673,23364674,23364675",
+    "lazyload": "on",
+    "centered_slides": "on",
+    "speed": "2000",
+    "autoplay_speed": "0",
+    "autoplay_viewport": "100%",
+    "space_between": "5",
+    "infinite_smooth_scrolling": "on",
+    "arrow_position": "inside",
+    "touch_move": "on",
+    "arrow_color": "#FFFFFF",
+    "arrow_background_color": "#5956E9",
+    "dots_inactive_color": "#5956E9",
+    "_builder_version": "4.27.4",
+    "_module_preset": "default",
+    "border_radii_arrow": "on|30px|30px|30px|30px",
+    "border_radii_thumbnails_inactive_image": "on|20px|20px|20px|20px",
+    "border_radii_thumbnails_active_image": "on|20px|20px|20px|20px",
+    "global_colors_info": "{}"
+   }
+  },
+  {
+   "ids": [
+    "23364691",
+    "23364692",
+    "23364702",
+    "23364689",
+    "23364710",
+    "23364677",
+    "23364678",
+    "23364679",
+    "23364681",
+    "23364682",
+    "23364683",
+    "23364686",
+    "23364687",
+    "23364676",
+    "23364688",
+    "23364693",
+    "23364697",
+    "23364698",
+    "23364699",
+    "23364700",
+    "23364701",
+    "23364705",
+    "23364706",
+    "23364708",
+    "23364709"
+   ],
+   "count": 25,
+   "attrs": {
+    "gallery_ids": "23364691,23364692,23364702,23364689,23364710,23364677,23364678,23364679,23364681,23364682,23364683,23364686,23364687,23364676,23364688,23364693,23364697,23364698,23364699,23364700,23364701,23364705,23364706,23364708,23364709",
+    "lazyload": "on",
+    "centered_slides": "on",
+    "speed": "2000",
+    "autoplay_speed": "0",
+    "autoplay_viewport": "100%",
+    "space_between": "5",
+    "infinite_smooth_scrolling": "on",
+    "arrow_position": "inside",
+    "touch_move": "on",
+    "arrow_color": "#FFFFFF",
+    "arrow_background_color": "#5956E9",
+    "dots_inactive_color": "#5956E9",
+    "_builder_version": "4.27.4",
+    "_module_preset": "default",
+    "border_radii_arrow": "on|30px|30px|30px|30px",
+    "border_radii_thumbnails_inactive_image": "on|20px|20px|20px|20px",
+    "border_radii_thumbnails_active_image": "on|20px|20px|20px|20px",
+    "global_colors_info": "{}"
+   }
+  },
+  {
+   "ids": [
+    "23364774",
+    "23364783",
+    "23364782",
+    "23364781",
+    "23364780",
+    "23364779",
+    "23364778",
+    "23364777",
+    "23364776"
+   ],
+   "count": 9,
+   "attrs": {
+    "gallery_ids": "23364774,23364783,23364782,23364781,23364780,23364779,23364778,23364777,23364776",
+    "lazyload": "on",
+    "centered_slides": "on",
+    "speed": "2000",
+    "autoplay_speed": "0",
+    "autoplay_viewport": "100%",
+    "space_between": "5",
+    "infinite_smooth_scrolling": "on",
+    "arrow_position": "inside",
+    "touch_move": "on",
+    "arrow_color": "#FFFFFF",
+    "arrow_background_color": "#5956E9",
+    "dots_inactive_color": "#5956E9",
+    "_builder_version": "4.27.4",
+    "_module_preset": "default",
+    "border_radii_arrow": "on|30px|30px|30px|30px",
+    "border_radii_thumbnails_inactive_image": "on|20px|20px|20px|20px",
+    "border_radii_thumbnails_active_image": "on|20px|20px|20px|20px",
+    "global_colors_info": "{}"
+   }
+  }
+ ]
+}
