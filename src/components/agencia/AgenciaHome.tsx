@@ -4,6 +4,7 @@ import { Hero, Logos, Nivel, Servicios, Ventas } from './secciones-1'
 import { Aportar, Nosotros, Pasos } from './secciones-2'
 import { Portafolio, Testimonios } from './secciones-3'
 import { Blog, CtaVentas, Herramientas, Precios } from './secciones-4'
+import { CursorPersonalizado } from './tech'
 
 /**
  * Home de Blis Agencia Creativa.
@@ -15,8 +16,12 @@ import { Blog, CtaVentas, Herramientas, Precios } from './secciones-4'
 export function AgenciaHome() {
   return (
     <>
+      <a href="#contenido" className="salto-contenido">
+        Saltar al contenido
+      </a>
+      <CursorPersonalizado />
       <Header />
-      <main>
+      <main id="contenido">
         <Hero />
         <Servicios />
         <Nivel />

@@ -17,6 +17,9 @@ export default defineConfig({
       srcDirectory: 'src',
     }),
     viteReact(),
-    nitro(),
+    nitro({
+      compressPublicAssets: { gzip: true, brotli: true },
+      plugins: ['./server/plugins/compresion.ts'],
+    }),
   ],
 })

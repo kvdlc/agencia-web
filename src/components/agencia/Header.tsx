@@ -1,9 +1,39 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { imagenes, navegacion, sitio } from '~/data/contenido'
-import { cx } from './comunes'
+import { Boton, IconoCerrar, IconoFlecha } from './comunes'
 
 export function Header() {
   const [abierto, setAbierto] = useState(false)
+  const [compacto, setCompacto] = useState(false)
+  const barraRef = useRef<HTMLSpanElement>(null)
+  const cerrarRef = useRef<HTMLButtonElement>(null)
+  const origenRef = useRef<Element | null>(null)
+
+  useEffect(() => {
+    let pendiente = false
+
+    const actualizar = () => {
+      pendiente = false
+      const alto = document.documentElement.scrollHeight - window.innerHeight
+      const avance = alto > 0 ? Math.min(1, Math.max(0, window.scrollY / alto)) : 0
+      if (barraRef.current) barraRef.current.style.transform = `scaleX(${avance})`
+      setCompacto(window.scrollY > 24)
+    }
+
+    const alScroll = () => {
+      if (pendiente) return
+      pendiente = true
+      requestAnimationFrame(actualizar)
+    }
+
+    actualizar()
+    window.addEventListener('scroll', alScroll, { passive: true })
+    window.addEventListener('resize', alScroll)
+    return () => {
+      window.removeEventListener('scroll', alScroll)
+      window.removeEventListener('resize', alScroll)
+    }
+  }, [])
 
   useEffect(() => {
     const alPresionar = (evento: KeyboardEvent) => {
@@ -14,116 +44,191 @@ export function Header() {
   }, [])
 
   useEffect(() => {
-    document.body.style.overflow = abierto ? 'hidden' : ''
-    return () => {
-      document.body.style.overflow = ''
+    if (abierto) {
+      origenRef.current = document.activeElement
+      document.body.style.overflow = 'hidden'
+      const t = window.setTimeout(() => cerrarRef.current?.focus(), 120)
+      return () => {
+        window.clearTimeout(t)
+        document.body.style.overflow = ''
+      }
     }
+
+    document.body.style.overflow = ''
+    if (origenRef.current instanceof HTMLElement) origenRef.current.focus()
+    return undefined
   }, [abierto])
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-black/[0.04] bg-white/95 backdrop-blur">
-        <div className="contenedor flex h-[100px] items-center justify-between gap-4">
-          <a href="#inicio" className="flex items-center" aria-label={`${sitio.nombre} · inicio`}>
-            <img
-              src={imagenes.logo}
-              alt="Blis · Agencia Creativa"
-              width={739}
-              height={323}
-              className="h-[66px] w-auto md:h-[76px]"
-            />
-          </a>
+      <header className="header" data-compacto={compacto}>
+        <div className="contenedor">
+          <div className="header__barra">
+            <a href="#inicio" className="marca-chip" aria-label={`${sitio.nombre} · inicio`}>
+              <img
+                src={imagenes.logo}
+                alt="Blis · Agencia Creativa"
+                width={739}
+                height={323}
+                className="h-[34px] w-auto md:h-[38px]"
+              />
+            </a>
 
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => setAbierto(true)}
-              className="grid h-12 w-12 place-items-center rounded-xl transition hover:bg-ag-cielo"
-              aria-label="Abrir menú"
-              aria-expanded={abierto}
-              aria-controls="menu-lateral"
-            >
-              <img src={imagenes.menuIcono} alt="" width={44} height={44} className="h-9 w-9" />
-            </button>
+            <nav aria-label="Secciones de la página" className="header__nav">
+              {navegacion.slice(0, 4).map((item, i) => (
+                <a key={item.id} href={`#${item.id}`} className="header__enlace">
+                  <span aria-hidden="true" className="mr-2 text-[var(--color-menta-clara)] opacity-50">
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  {item.titulo}
+                </a>
+              ))}
+            </nav>
+
+            <div className="header__acciones">
+              <a
+                href={`tel:${sitio.telefono.replace(/\s/g, '')}`}
+                className="header__telefono"
+              >
+                {sitio.telefono}
+              </a>
+              <Boton
+                href="#contacto"
+                tono="primario"
+                variante="chico"
+                magnetico={false}
+                className="hidden sm:inline-flex"
+              >
+                Hablemos
+              </Boton>
+              <button
+                type="button"
+                onClick={() => setAbierto(true)}
+                className="boton-menu"
+                aria-label="Abrir menú"
+                aria-expanded={abierto}
+                aria-controls="menu-lateral"
+              >
+                <img
+                  src={imagenes.menuIcono}
+                  alt=""
+                  width={44}
+                  height={44}
+                  aria-hidden="true"
+                  className="h-[18px] w-[18px] opacity-90"
+                />
+                <span className="hidden text-[11px] font-medium uppercase tracking-[0.18em] sm:inline">
+                  Menú
+                </span>
+              </button>
+            </div>
           </div>
+        </div>
+
+        <div className="progreso" aria-hidden="true">
+          <span ref={barraRef} className="progreso__barra" style={{ transform: 'scaleX(0)' }} />
         </div>
       </header>
 
-      {/* Fondo oscuro */}
       <div
-        className={cx(
-          'fixed inset-0 z-[60] bg-black/40 transition-opacity duration-300',
-          abierto ? 'opacity-100' : 'pointer-events-none opacity-0',
-        )}
-        onClick={() => setAbierto(false)}
-        aria-hidden="true"
-      />
-
-      {/* Panel lateral */}
-      <aside
         id="menu-lateral"
-        className="menu-panel fixed right-0 top-0 z-[70] flex h-full w-[min(430px,92vw)] flex-col overflow-y-auto bg-white shadow-[-20px_0_60px_rgba(0,0,0,0.18)]"
+        className="menu"
         data-abierto={abierto}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Menú de navegación"
         aria-hidden={!abierto}
       >
-        <div className="flex items-center justify-between px-7 pb-4 pt-7">
-          <img src={imagenes.logoMenu} alt="Blis" width={120} height={120} className="h-16 w-auto" />
-          <button
-            type="button"
-            onClick={() => setAbierto(false)}
-            className="grid h-10 w-10 place-items-center rounded-full bg-ag-cielo text-xl font-bold text-ag-morado transition hover:bg-ag-morado hover:text-white"
-            aria-label="Cerrar menú"
-          >
-            ×
-          </button>
-        </div>
-
-        <p className="px-7 pb-5 text-[26px] font-bold leading-tight text-ag-tinta">
-          ¿Cómo te ayudamos hoy?
-        </p>
-
-        <nav aria-label="Menú principal" className="flex flex-col">
-          {navegacion.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              onClick={() => setAbierto(false)}
-              className="group flex items-start gap-4 px-7 py-4 transition hover:bg-ag-cielo"
-            >
+        <div className="menu__panel">
+          <div className="menu__cabecera">
+            <div className="flex items-center gap-4">
               <img
-                src={imagenes.menuIconos[item.icono] ?? imagenes.menuIconos[0]}
-                alt=""
-                width={55}
-                height={55}
-                className="mt-1 h-11 w-11 flex-none"
+                src={imagenes.logoMenu}
+                alt="Blis"
+                width={120}
+                height={120}
+                loading="lazy"
+                decoding="async"
+                className="h-12 w-12 rounded-full"
               />
-              <span className="flex flex-col">
-                <span className="text-[17px] font-bold text-ag-morado-oscuro transition group-hover:text-ag-verde">
-                  {item.titulo}
-                </span>
-                <span className="text-[13px] leading-snug text-ag-gris">{item.descripcion}</span>
-              </span>
-            </a>
-          ))}
-        </nav>
+              <div>
+                <p className="t-mono text-[9px] text-white/45">Blis Agencia Creativa</p>
+                <p className="text-sm text-white/80">Menú principal</p>
+              </div>
+            </div>
+            <button
+              ref={cerrarRef}
+              type="button"
+              onClick={() => setAbierto(false)}
+              className="menu__cerrar"
+              aria-label="Cerrar menú"
+            >
+              <IconoCerrar />
+            </button>
+          </div>
 
-        <div className="mt-auto flex flex-col gap-3 border-t border-black/5 px-7 py-7">
-          <a
-            href="https://bliscorp.link/agencia-central-280702"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn--morado w-full text-base"
-          >
-            Contáctanos
-          </a>
-          <a href={`tel:${sitio.telefono.replace(/\s/g, '')}`} className="text-sm text-ag-gris">
-            {sitio.telefono}
-          </a>
-          <a href={`mailto:${sitio.email}`} className="text-sm text-ag-gris">
-            {sitio.email}
-          </a>
+          <div className="menu__cuerpo">
+            <div>
+              <p className="t-h2 max-w-[16ch] text-white">¿Cómo te ayudamos hoy?</p>
+              <nav aria-label="Menú principal" className="menu__lista mt-6">
+                {navegacion.map((item, i) => (
+                  <a
+                    key={item.id}
+                    href={`#${item.id}`}
+                    onClick={() => setAbierto(false)}
+                    className="menu__enlace"
+                  >
+                    <span className="menu__num" aria-hidden="true">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <span className="menu__icono" aria-hidden="true">
+                      <img
+                        src={imagenes.menuIconos[item.icono] ?? imagenes.menuIconos[0]}
+                        alt=""
+                        width={55}
+                        height={55}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-7 w-7 object-contain"
+                      />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="menu__titulo">{item.titulo}</span>
+                      <span className="menu__desc">{item.descripcion}</span>
+                    </span>
+                    <IconoFlecha className="menu__flecha h-4 w-4" />
+                  </a>
+                ))}
+              </nav>
+            </div>
+
+            <aside className="menu__aside glass">
+              <p className="t-mono text-[9px] text-white/40">Contacto directo</p>
+              <div className="menu__dato">
+                <span className="t-mono text-[8.5px] text-white/35">Teléfono</span>
+                <a href={`tel:${sitio.telefono.replace(/\s/g, '')}`}>{sitio.telefono}</a>
+              </div>
+              <div className="menu__dato">
+                <span className="t-mono text-[8.5px] text-white/35">Correo</span>
+                <a href={`mailto:${sitio.email}`}>{sitio.email}</a>
+              </div>
+              <div className="menu__dato border-b-0 pb-0">
+                <span className="t-mono text-[8.5px] text-white/35">Presencia</span>
+                <span className="text-sm text-white/80">{sitio.paises.join(' · ')}</span>
+              </div>
+              <Boton
+                href="https://bliscorp.link/agencia-central-280702"
+                externo
+                tono="primario"
+                className="mt-2 w-full"
+                magnetico={false}
+              >
+                Contáctanos
+              </Boton>
+            </aside>
+          </div>
         </div>
-      </aside>
+      </div>
     </>
   )
 }

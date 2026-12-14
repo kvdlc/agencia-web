@@ -1,134 +1,160 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
 
 export const cx = (...clases: (string | false | null | undefined)[]) =>
   clases.filter(Boolean).join(' ')
 
 /* ------------------------------------------------------------------ */
-/* Antetítulo con la rayita morada                                     */
+/* Etiqueta numérica: «01 — SERVICIOS»                                 */
 /* ------------------------------------------------------------------ */
 
-export function Eyebrow({
-  children,
-  linea = 'izquierda',
+export function Etiqueta({
+  numero,
+  texto,
   className,
 }: {
-  children: ReactNode
-  linea?: 'izquierda' | 'arriba' | 'ninguna'
+  numero: string
+  texto: string
   className?: string
 }) {
   return (
-    <p
-      className={cx(
-        'eyebrow',
-        linea === 'izquierda' && 'eyebrow--izquierda',
-        linea === 'arriba' && 'eyebrow--arriba',
-        className,
-      )}
-    >
-      {children}
+    <p className={cx('etiqueta', className)}>
+      <span className="etiqueta__num">{numero}</span>
+      <span className="etiqueta__linea" aria-hidden="true" />
+      <span>{texto}</span>
     </p>
   )
 }
 
 /* ------------------------------------------------------------------ */
-/* Ondas de unión entre secciones                                      */
+/* Pill con punto pulsante                                             */
 /* ------------------------------------------------------------------ */
 
-export function Ola({
-  posicion = 'bottom',
-  color = '#ffffff',
-  alto = 90,
+export function Pill({
+  children,
+  claro = false,
   className,
 }: {
-  posicion?: 'top' | 'bottom'
-  color?: string
-  alto?: number
+  children: ReactNode
+  claro?: boolean
   className?: string
 }) {
   return (
-    <div
-      aria-hidden="true"
-      className={cx('ola', posicion === 'bottom' ? 'bottom-0' : 'top-0', className)}
-      style={{ height: alto }}
-    >
-      <svg
-        viewBox="0 0 1440 120"
-        preserveAspectRatio="none"
-        style={{ transform: posicion === 'top' ? 'scaleY(-1)' : undefined }}
-      >
-        <path
-          d="M0,58 C180,112 360,118 540,96 C720,74 900,28 1080,20 C1230,14 1350,34 1440,56 L1440,120 L0,120 Z"
-          fill={color}
-        />
-      </svg>
+    <span className={cx('pill', claro && 'pill--claro', className)}>
+      <span className="pill__punto" aria-hidden="true" />
+      {children}
+    </span>
+  )
+}
+
+/* ------------------------------------------------------------------ */
+/* Rejilla técnica de 12 columnas                                      */
+/* ------------------------------------------------------------------ */
+
+export function Rejilla({ className }: { className?: string }) {
+  return (
+    <div className={cx('rejilla', className)} aria-hidden="true">
+      {Array.from({ length: 12 }, (_, i) => (
+        <span key={i} />
+      ))}
     </div>
   )
 }
 
 /* ------------------------------------------------------------------ */
-/* Formas decorativas                                                  */
+/* Botones magnéticos con shine                                        */
 /* ------------------------------------------------------------------ */
 
-export function Forma({
-  color,
-  tamano,
-  className,
-  radio,
-  opacidad = 1,
-}: {
-  color: string
-  tamano: number
-  className?: string
-  radio?: string
-  opacidad?: number
-}) {
-  return (
-    <span
-      aria-hidden="true"
-      className={cx('forma', className)}
-      style={{
-        width: tamano,
-        height: tamano,
-        background: color,
-        borderRadius: radio,
-        opacity: opacidad,
-      }}
-    />
-  )
-}
-
-/* ------------------------------------------------------------------ */
-/* Botones                                                             */
-/* ------------------------------------------------------------------ */
+export type TonoBoton = 'primario' | 'secundario' | 'violeta' | 'claro' | 'fantasma'
 
 export function Boton({
   href,
   children,
-  tono = 'verde',
+  tono = 'primario',
   icono,
   className,
   externo,
   variante = 'normal',
+  magnetico = true,
   ...rest
 }: {
   href: string
   children: ReactNode
-  tono?: 'verde' | 'morado' | 'blanco'
+  tono?: TonoBoton
   icono?: ReactNode
   className?: string
   externo?: boolean
   variante?: 'normal' | 'chico'
+  magnetico?: boolean
 } & Omit<React.AnchorHTMLAttributes<HTMLAnchorElement>, 'href' | 'className'>) {
+  const ref = useRef<HTMLAnchorElement>(null)
+
+  function alMover(evento: React.PointerEvent<HTMLAnchorElement>) {
+    if (!magnetico || evento.pointerType !== 'mouse' || !ref.current) return
+    const caja = ref.current.getBoundingClientRect()
+    const dx = (evento.clientX - (caja.left + caja.width / 2)) * 0.16
+    const dy = (evento.clientY - (caja.top + caja.height / 2)) * 0.22
+    ref.current.style.transform = `translate3d(${Math.max(-7, Math.min(7, dx))}px, ${Math.max(
+      -6,
+      Math.min(6, dy),
+    )}px, 0)`
+  }
+
+  function alSalir() {
+    if (ref.current) ref.current.style.transform = ''
+  }
+
   return (
     <a
+      ref={ref}
       href={href}
-      className={cx('btn', `btn--${tono}`, variante === 'chico' && 'btn--chico', className)}
+      onPointerMove={alMover}
+      onPointerLeave={alSalir}
+      className={cx(
+        'btn-tech',
+        `btn-tech--${tono}`,
+        variante === 'chico' && 'btn-tech--chico',
+        className,
+      )}
       {...(externo ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       {...rest}
     >
-      {children}
-      {icono}
+      <span>{children}</span>
+      {icono ?? <IconoFlecha className="h-4 w-4" />}
     </a>
+  )
+}
+
+export function IconoFlecha({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className={className ?? 'h-[18px] w-[18px]'}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  )
+}
+
+export function IconoFlechaIzquierda({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className={className ?? 'h-[18px] w-[18px]'}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M19 12H5M11 6l-6 6 6 6" />
+    </svg>
   )
 }
 
@@ -138,9 +164,64 @@ export function IconoCohete({ className }: { className?: string }) {
       aria-hidden="true"
       viewBox="0 0 24 24"
       className={className ?? 'h-[18px] w-[18px]'}
-      fill="currentColor"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
     >
-      <path d="M14.5 3.2c2.7-.9 5.4-.8 6.3.1.9.9 1 3.6.1 6.3-.7 2.2-2 4.3-3.8 6.1l-.5.5-1.9-1.9-3.3-3.3-1.9-1.9.5-.5c1.8-1.8 3.9-3.1 6.1-3.8l-1.6-1.6Zm-5.6 8.4 3.5 3.5-1.2 3.4c-.2.6-.9.9-1.4.5l-1.6-1.3-2.9 2.9c-.4.4-1 .4-1.4 0-.4-.4-.4-1 0-1.4l2.9-2.9-1.3-1.6c-.4-.5-.1-1.2.5-1.4l2.9-1.7Z" />
+      <path d="M4.5 16.5 3 21l4.5-1.5M14 6.5c2.6-2.6 5.4-3.1 6.4-2.1 1 1 .5 3.8-2.1 6.4a14 14 0 0 1-4.9 3.4l-3.8-3.8A14 14 0 0 1 14 6.5Z" />
+      <path d="m9.2 14.8-2.7-2.7M13.3 4.6l-.9 2.2M19.4 10.7l-2.2.9M8 16l-2 2" />
+    </svg>
+  )
+}
+
+export function IconoCheck({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className={className ?? 'h-3 w-3'}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="m5 12.5 4.5 4.5L19 7" />
+    </svg>
+  )
+}
+
+export function IconoAlerta({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className={className ?? 'h-3 w-3'}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+    >
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7.8v5.4M12 16.6v.1" />
+    </svg>
+  )
+}
+
+export function IconoCerrar({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className={className ?? 'h-5 w-5'}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+    >
+      <path d="M6 6l12 12M18 6 6 18" />
     </svg>
   )
 }
@@ -154,21 +235,31 @@ export function Revelar({
   className,
   retardo = 0,
   como: Etiqueta = 'div',
+  escala = false,
+  estilo,
 }: {
   children: ReactNode
   className?: string
   retardo?: number
-  como?: 'div' | 'li' | 'section' | 'article'
+  como?: 'div' | 'li' | 'section' | 'article' | 'figure' | 'span'
+  escala?: boolean
+  estilo?: CSSProperties
 }) {
   const ref = useRef<HTMLElement | null>(null)
 
   useEffect(() => {
     const nodo = ref.current
     if (!nodo) return
-    if (typeof IntersectionObserver === 'undefined') {
+
+    const reducido =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+
+    if (reducido || typeof IntersectionObserver === 'undefined') {
       nodo.dataset.visible = 'true'
       return
     }
+
     const observador = new IntersectionObserver(
       (entradas) => {
         for (const entrada of entradas) {
@@ -178,7 +269,7 @@ export function Revelar({
           }
         }
       },
-      { rootMargin: '0px 0px -12% 0px', threshold: 0.12 },
+      { rootMargin: '0px 0px -10% 0px', threshold: 0.08 },
     )
     observador.observe(nodo)
     return () => observador.disconnect()
@@ -188,10 +279,32 @@ export function Revelar({
     <Etiqueta
       // @ts-expect-error -- ref genérica según la etiqueta elegida
       ref={ref}
-      className={cx('revelar', className)}
-      style={retardo ? { transitionDelay: `${retardo}ms` } : undefined}
+      className={cx('revelar', escala && 'revelar--escala', className)}
+      style={{ ...estilo, '--retardo': `${retardo}ms` } as CSSProperties}
     >
       {children}
     </Etiqueta>
+  )
+}
+
+/* ------------------------------------------------------------------ */
+/* Formas decorativas suaves                                           */
+/* ------------------------------------------------------------------ */
+
+export function Glow({
+  color = 'violeta',
+  className,
+  tamano = 420,
+}: {
+  color?: 'violeta' | 'menta'
+  className?: string
+  tamano?: number
+}) {
+  return (
+    <span
+      aria-hidden="true"
+      className={cx('capa-glow', `capa-glow--${color}`, className)}
+      style={{ width: tamano, height: tamano }}
+    />
   )
 }

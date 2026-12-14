@@ -1,7 +1,15 @@
 import { useState } from 'react'
 import { blogPie, conversemos, imagenes, sitio } from '~/data/contenido'
 import { posts } from '~/data/blog'
-import { Forma, Ola, cx } from './comunes'
+import {
+  Boton,
+  Etiqueta,
+  IconoAlerta,
+  IconoFlecha,
+  Pill,
+  cx,
+} from './comunes'
+import { Marquee } from './tech'
 
 /* ------------------------------------------------------------------ */
 /* Iconos sociales (los mismos enlaces que el original)                */
@@ -39,9 +47,9 @@ function IconoRed({ nombre, d }: { nombre: string; d: string }) {
     <a
       href="#contacto"
       aria-label={`Seguir en ${nombre}`}
-      className="grid h-8 w-8 place-items-center rounded-md text-white transition hover:opacity-80"
+      className="red-social"
     >
-      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor" aria-hidden="true">
+      <svg viewBox="0 0 24 24" className="h-[17px] w-[17px]" fill="currentColor" aria-hidden="true">
         <path d={d} />
       </svg>
     </a>
@@ -53,159 +61,229 @@ function IconoRed({ nombre, d }: { nombre: string; d: string }) {
 /* ------------------------------------------------------------------ */
 
 export function Footer() {
-  return (
-    <footer id="contacto" className="relative">
-      {/* Artículos del pie */}
-      <section className="relative overflow-hidden bg-ag-cielo pb-14 pt-[130px]">
-        <Ola posicion="top" color="#ffffff" alto={100} />
-        <Forma color="#fbe771" tamano={110} className="left-[2.5%] top-[8px] z-0 hidden md:block" />
-        <img
-          src={imagenes.footer.cubo}
-          alt=""
-          aria-hidden="true"
-          className="absolute right-[10%] top-[46px] hidden h-[64px] w-auto -rotate-12 md:block"
-        />
+  const anio = new Date().getFullYear()
+  const copyright = sitio.copyright.replace(/20\d\d/, String(anio))
 
-        <div className="contenedor relative z-10 grid gap-8 md:grid-cols-3">
-          {blogPie.map((columna) => (
-            <div key={columna.titulo}>
-              <h2 className="mb-4 text-[20px] font-bold text-ag-tinta">{columna.titulo}</h2>
-              <ul className="flex flex-col gap-3">
-                {columna.items.map((clave, i) => {
-                  const post = posts[clave]
-                  if (!post) return null
-                  return (
-                    <li key={`${clave}-${i}`}>
-                      <a
-                        href={post.href}
-                        className="flex items-start gap-3 rounded-xl bg-white p-3 shadow-[0_2px_20px_rgba(20,20,43,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(20,20,43,0.12)]"
-                      >
-                        <img
-                          src={post.imagen}
-                          alt=""
-                          width={92}
-                          height={64}
-                          decoding="async"
-                          className="h-[64px] w-[92px] flex-none rounded-lg object-cover"
-                        />
-                        <span className="flex flex-col gap-1.5">
-                          <span className="text-[13px] font-bold leading-snug text-ag-morado">
-                            {post.titulo}
-                          </span>
-                          <span className="text-[11px] font-semibold text-ag-verde">
-                            {post.categorias.join(', ')}
-                          </span>
-                        </span>
-                      </a>
-                    </li>
-                  )
-                })}
-              </ul>
+  return (
+    <footer id="contacto" className="footer">
+      {/* Marquesina */}
+      <div className="border-y border-white/[0.07] py-6 md:py-8">
+        <Marquee>
+          <span className="marquee__item">
+            {sitio.nombreCorto} Agencia Creativa <span className="marquee__punto" />
+            Branding <span className="marquee__punto" />
+            <span className="marquee__item--lleno">Web</span> <span className="marquee__punto" />
+            Contenido <span className="marquee__punto" />
+          </span>
+        </Marquee>
+      </div>
+
+      {/* Artículos del pie */}
+      <section className="footer__bloque">
+        <div className="contenedor">
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <Etiqueta numero="14" texto="Recursos" />
+              <p className="t-h3 mt-3 text-white">Aprende mientras construyes tu marca</p>
             </div>
-          ))}
+            <Pill>Contenido gratuito</Pill>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {blogPie.map((columna) => (
+              <div key={columna.titulo}>
+                <h2 className="footer__columna-titulo mb-2">{columna.titulo}</h2>
+                <ul className="flex flex-col gap-1">
+                  {columna.items.map((clave, i) => {
+                    const post = posts[clave]
+                    if (!post) return null
+                    return (
+                      <li key={`${clave}-${i}`}>
+                        <a href={post.href} className="footer__post">
+                          <img
+                            src={post.imagen}
+                            alt=""
+                            width={92}
+                            height={64}
+                            loading="lazy"
+                            decoding="async"
+                          />
+                          <span className="min-w-0">
+                            <span className="block text-[0.8rem] font-medium leading-snug text-white/85 transition hover:text-[var(--mint-2)]">
+                              {post.titulo}
+                            </span>
+                            <span className="mt-1 block font-mono text-[8px] uppercase tracking-[0.12em] text-[var(--mint)]">
+                              {post.categorias.join(', ')}
+                            </span>
+                          </span>
+                        </a>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* Conversemos + formulario */}
-      <section className="relative overflow-hidden bg-ag-cielo pb-24">
-        <Forma color="#5956e9" tamano={96} className="-right-6 top-[52%] hidden md:block" />
+      <section className="footer__bloque relative overflow-hidden">
+        <img
+          src={imagenes.footer.cubo}
+          alt=""
+          aria-hidden="true"
+          width={120}
+          height={120}
+          loading="lazy"
+          decoding="async"
+          className="absolute right-[4%] top-10 hidden h-[62px] w-auto -rotate-12 opacity-70 lg:block"
+        />
         <img
           src={imagenes.footer.campana}
           alt=""
           aria-hidden="true"
-          className="absolute bottom-6 left-[46%] hidden h-[90px] w-auto rotate-6 md:block"
+          width={175}
+          height={175}
+          loading="lazy"
+          decoding="async"
+          className="absolute bottom-8 left-[3%] hidden h-[78px] w-auto rotate-6 opacity-60 lg:block"
         />
-
-        <div className="contenedor grid gap-10 lg:grid-cols-2">
-          <div className="tarjeta p-7 md:p-9">
-            <h2 className="titulo-degradado text-[38px] font-bold leading-tight md:text-[48px]">
-              {conversemos.titulo}
-            </h2>
-            <p className="mt-4 max-w-[420px] text-[16px] leading-relaxed text-ag-gris">
+        <div className="contenedor grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-stretch">
+          <div className="glass borde-luz p-6 md:p-9">
+            <Etiqueta numero="15" texto="Contacto" />
+            <h2 className="t-h2 mt-4 text-white">{conversemos.titulo}</h2>
+            <p className="mt-4 max-w-[42ch] text-[0.95rem] leading-relaxed text-white/60">
               {conversemos.intro}
             </p>
 
-            <ul className="mt-7 flex flex-col gap-4">
+            <ul className="mt-7 flex flex-col gap-2">
               {conversemos.beneficios.map((beneficio) => (
-                <li
-                  key={beneficio.titulo}
-                  className="flex items-start gap-4 rounded-[14px] bg-[#f6f8fd] px-4 py-3.5"
-                >
+                <li key={beneficio.titulo} className="beneficio">
                   <img
                     src={beneficio.icono}
                     alt=""
                     aria-hidden="true"
                     width={60}
                     height={60}
+                    loading="lazy"
                     decoding="async"
-                    className="h-11 w-11 flex-none object-contain"
+                    className="beneficio__icono"
                   />
                   <div>
-                    <p className="text-[16px] font-bold leading-snug text-ag-tinta">
+                    <p className="text-[0.92rem] font-semibold leading-snug text-white/90">
                       {beneficio.titulo}
                     </p>
-                    <p className="mt-1 text-[13px] leading-snug text-ag-gris">{beneficio.texto}</p>
+                    <p className="mt-1 text-[0.8rem] leading-relaxed text-white/50">
+                      {beneficio.texto}
+                    </p>
                   </div>
                 </li>
               ))}
             </ul>
+
+            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4 border-t border-white/10 pt-6">
+              <a
+                href={`tel:${sitio.telefono.replace(/\s/g, '')}`}
+                className="group flex items-center gap-2 font-mono text-[11px] tracking-[0.08em] text-white/70 transition hover:text-[var(--mint-2)]"
+              >
+                <span className="grid h-8 w-8 place-items-center rounded-full border border-white/15">
+                  ↗
+                </span>
+                {sitio.telefono}
+              </a>
+              <a
+                href={`mailto:${sitio.email}`}
+                className="group flex items-center gap-2 font-mono text-[11px] tracking-[0.08em] text-white/70 transition hover:text-[var(--mint-2)]"
+              >
+                <span className="grid h-8 w-8 place-items-center rounded-full border border-white/15">
+                  @
+                </span>
+                {sitio.email}
+              </a>
+            </div>
           </div>
 
-          <div className="pt-2">
-            <p className="eyebrow eyebrow--izquierda text-[16px] leading-snug">
-              {conversemos.formTitulo}
-            </p>
+          <div className="glass borde-luz p-6 md:p-9">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+              <div className="min-w-0">
+                <p className="t-mono text-[9px] text-[var(--mint-2)]">Formulario</p>
+                <p className="mt-2 max-w-[34ch] text-[0.98rem] font-medium leading-snug text-white/85">
+                  {conversemos.formTitulo}
+                </p>
+              </div>
+              <Pill className="shrink-0">Respuesta en 24 h</Pill>
+            </div>
+
             <FormularioContacto />
           </div>
         </div>
       </section>
 
-      {/* Bloque morado */}
-      <section className="relative overflow-hidden bg-ag-morado pb-8 pt-24 text-white">
-        <Ola posicion="top" color="#edf8ff" alto={90} />
+      {/* Cierre */}
+      <section className="footer__bloque pb-10">
+        <div className="contenedor">
+          <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-white/[0.03] px-6 py-12 md:px-12">
+            <span className="capa-glow capa-glow--violeta -right-20 -top-24 h-[320px] w-[320px]" aria-hidden="true" />
+            <div className="relative flex flex-col items-center text-center">
+              <img
+                src={imagenes.logoBlanco}
+                alt="Blis Agencia Creativa"
+                width={300}
+                height={130}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-[220px] md:w-[270px]"
+              />
+              <p className="mt-6 max-w-[78ch] text-[0.8rem] leading-relaxed text-white/55">
+                {conversemos.pie}
+              </p>
 
-        <div className="contenedor relative flex flex-col items-center text-center">
-          <img
-            src={imagenes.logoBlanco}
-            alt="Blis Agencia Creativa"
-            width={300}
-            height={130}
-            decoding="async"
-            className="h-auto w-[230px] md:w-[280px]"
-          />
-          <p className="mt-6 max-w-[860px] text-[13px] leading-relaxed text-white/90">
-            {conversemos.pie}
-          </p>
+              <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-2 font-mono text-[9px] uppercase tracking-[0.18em] text-white/60">
+                {sitio.paises.map((pais, i) => (
+                  <li key={pais} className="flex items-center gap-2">
+                    {i > 0 && (
+                      <span aria-hidden="true" className="text-[var(--mint)]">
+                        +
+                      </span>
+                    )}
+                    {pais}
+                  </li>
+                ))}
+              </ul>
 
-          <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-2 text-[12px] font-bold uppercase tracking-wide text-white">
-            {sitio.paises.map((pais, i) => (
-              <li key={pais} className="flex items-center gap-2">
-                {i > 0 && <span aria-hidden="true" className="text-white/40">|</span>}
-                {pais}
-              </li>
-            ))}
-          </ul>
+              <Boton
+                href="https://bliscorp.link/agencia-central-280702"
+                externo
+                tono="primario"
+                className="mt-8"
+              >
+                Hablemos de tu proyecto
+              </Boton>
+            </div>
+          </div>
 
-          <div className="mt-8 flex w-full flex-col-reverse items-center gap-6 border-t border-white/20 pt-6 md:flex-row md:justify-between">
-            <p className="text-[13px] text-white/85">
-              {sitio.copyright} <span className="mx-2 text-white/40">|</span> Todos los derechos
-              reservados
-              <span className="mx-2 text-white/40">|</span>
-              {conversemos.legal.map((item, i) => (
-                <span key={item.texto}>
-                  {i > 0 && <span className="mx-2 text-white/40">|</span>}
-                  <a href={item.href} className="transition hover:text-white">
-                    {item.texto}
-                  </a>
-                </span>
+          <div className="mt-8 flex flex-col-reverse items-center justify-between gap-5 md:flex-row">
+            <p className="footer__legal">
+              <span>{copyright}</span>
+              <span aria-hidden="true">·</span>
+              <span>Todos los derechos reservados</span>
+              {conversemos.legal.map((item) => (
+                <a key={item.texto} href={item.href}>
+                  {item.texto}
+                </a>
               ))}
             </p>
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-2">
               {redes.map((red) => (
                 <IconoRed key={red.nombre} nombre={red.nombre} d={red.d} />
               ))}
             </div>
           </div>
+
+          <p className="mt-6 text-center font-mono text-[8.5px] uppercase tracking-[0.22em] text-white/40 md:text-right">
+            Diseñado y desarrollado por Blis Corp
+          </p>
         </div>
       </section>
     </footer>
@@ -217,134 +295,272 @@ export function Footer() {
 /* ------------------------------------------------------------------ */
 
 type EstadoEnvio = 'inicial' | 'enviando' | 'ok' | 'error'
+type Campo = 'nombre' | 'email' | 'celular' | 'asunto' | 'mensaje'
+
+interface Valores {
+  nombre: string
+  email: string
+  celular: string
+  asunto: string
+  mensaje: string
+}
+
+const VACIOS: Valores = { nombre: '', email: '', celular: '', asunto: '', mensaje: '' }
+
+const RE_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
+const RE_CELULAR = /^[0-9+()\s-]{7,20}$/
+
+function validar(campo: Campo, valor: string): string | null {
+  const limpio = valor.trim()
+  if (campo === 'nombre' && limpio.length < 2) return 'Escribe tu nombre.'
+  if (campo === 'email' && !RE_EMAIL.test(limpio)) return 'Revisa tu correo electrónico.'
+  if (campo === 'celular' && !RE_CELULAR.test(limpio)) return 'Revisa tu número de celular.'
+  return null
+}
 
 function FormularioContacto() {
   const [estado, setEstado] = useState<EstadoEnvio>('inicial')
-  const [error, setError] = useState('')
+  const [valores, setValores] = useState<Valores>(VACIOS)
+  const [errores, setErrores] = useState<Partial<Record<Campo, string>>>({})
+  const [tocados, setTocados] = useState<Partial<Record<Campo, boolean>>>({})
+  const [errorGlobal, setErrorGlobal] = useState('')
+
+  function actualizar(campo: Campo, valor: string) {
+    const siguientes = { ...valores, [campo]: valor }
+    setValores(siguientes)
+    if (tocados[campo]) {
+      const fallo = validar(campo, valor)
+      setErrores((actuales) => ({ ...actuales, [campo]: fallo ?? undefined }))
+    }
+  }
+
+  function alSalir(campo: Campo) {
+    setTocados((actuales) => ({ ...actuales, [campo]: true }))
+    const fallo = validar(campo, valores[campo])
+    setErrores((actuales) => ({ ...actuales, [campo]: fallo ?? undefined }))
+  }
 
   async function alEnviar(evento: React.FormEvent<HTMLFormElement>) {
     evento.preventDefault()
-    const formulario = evento.currentTarget
-    const datos = new FormData(formulario)
-    const nombre = String(datos.get('nombre') ?? '').trim()
-    const email = String(datos.get('email') ?? '').trim()
-    const celular = String(datos.get('celular') ?? '').trim()
-    const asunto = String(datos.get('asunto') ?? '').trim()
-    const mensaje = String(datos.get('mensaje') ?? '').trim()
 
-    if (nombre.length < 2) {
-      setError('Escribe tu nombre.')
-      setEstado('error')
-      return
+    const campos: Campo[] = ['nombre', 'email', 'celular']
+    const nuevosErrores: Partial<Record<Campo, string>> = {}
+    for (const campo of campos) {
+      const fallo = validar(campo, valores[campo])
+      if (fallo) nuevosErrores[campo] = fallo
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      setError('Revisa tu correo electrónico.')
+
+    if (Object.keys(nuevosErrores).length) {
+      setErrores(nuevosErrores)
+      setTocados({ nombre: true, email: true, celular: true })
       setEstado('error')
-      return
-    }
-    if (!/^[0-9+()\s-]{7,20}$/.test(celular)) {
-      setError('Revisa tu número de celular.')
-      setEstado('error')
+      setErrorGlobal('Revisa los campos marcados.')
+      const primerCampo = campos.find((campo) => nuevosErrores[campo])
+      requestAnimationFrame(() => {
+        if (primerCampo) document.getElementById(`contacto-${primerCampo}`)?.focus()
+      })
       return
     }
 
     setEstado('enviando')
-    setError('')
+    setErrorGlobal('')
 
     try {
       const { enviarLead } = await import('~/server/lead')
       const respuesta = await enviarLead({
         data: {
-          nombre,
-          email,
-          telefono: celular,
-          asunto,
-          mensaje,
+          nombre: valores.nombre.trim(),
+          email: valores.email.trim(),
+          telefono: valores.celular.trim(),
+          asunto: valores.asunto.trim(),
+          mensaje: valores.mensaje.trim(),
           presupuesto: 'No definido',
           proyecto: sitio.proyecto,
         },
       })
       if (respuesta?.ok) {
         setEstado('ok')
-        formulario.reset()
+        setValores(VACIOS)
+        setErrores({})
+        setTocados({})
       } else {
         setEstado('error')
-        setError('No pudimos enviar el mensaje. Intenta otra vez.')
+        setErrorGlobal('No pudimos enviar el mensaje. Intenta otra vez.')
       }
     } catch {
       setEstado('error')
-      setError('No pudimos enviar el mensaje. Intenta otra vez.')
+      setErrorGlobal('No pudimos enviar el mensaje. Intenta otra vez.')
     }
   }
 
+  if (estado === 'ok') {
+    return (
+      <div className="exito mt-6" role="status" aria-live="polite">
+        <span className="exito__circulo">
+          <svg viewBox="0 0 24 24" className="exito__check" fill="none" aria-hidden="true">
+            <path
+              d="m5 12.5 4.5 4.5L19 7"
+              stroke="currentColor"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+        <div>
+          <p className="t-h3 text-white">Mensaje enviado</p>
+          <p className="mt-2 text-sm text-white/60">{conversemos.agradecimiento}</p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setEstado('inicial')}
+          className="btn-tech btn-tech--secundario btn-tech--chico mt-2"
+        >
+          Enviar otra consulta
+        </button>
+      </div>
+    )
+  }
+
   return (
-    <form onSubmit={alEnviar} className="mt-6 flex flex-col gap-4" noValidate>
-      <div>
-        <label className="campo-label" htmlFor="contacto-nombre">
-          {conversemos.campos.nombre}
-        </label>
-        <input
+    <form onSubmit={alEnviar} className="formulario mt-7" noValidate>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <CampoFormulario
           id="contacto-nombre"
-          name="nombre"
-          className="campo"
+          nombre="nombre"
+          etiqueta={conversemos.campos.nombre}
+          valor={valores.nombre}
+          error={errores.nombre}
           autoComplete="name"
-          required
+          onCambio={actualizar}
+          onSalir={alSalir}
         />
-      </div>
-      <div>
-        <label className="campo-label" htmlFor="contacto-email">
-          {conversemos.campos.email}
-        </label>
-        <input
+        <CampoFormulario
           id="contacto-email"
-          name="email"
-          type="email"
-          className="campo"
+          nombre="email"
+          tipo="email"
+          etiqueta={conversemos.campos.email}
+          valor={valores.email}
+          error={errores.email}
           autoComplete="email"
-          required
+          onCambio={actualizar}
+          onSalir={alSalir}
         />
-      </div>
-      <div>
-        <label className="campo-label" htmlFor="contacto-celular">
-          {conversemos.campos.celular}
-        </label>
-        <input
+        <CampoFormulario
           id="contacto-celular"
-          name="celular"
-          type="tel"
-          className="campo"
+          nombre="celular"
+          tipo="tel"
+          etiqueta={conversemos.campos.celular}
+          valor={valores.celular}
+          error={errores.celular}
           autoComplete="tel"
-          required
+          onCambio={actualizar}
+          onSalir={alSalir}
+        />
+        <CampoFormulario
+          id="contacto-asunto"
+          nombre="asunto"
+          etiqueta={conversemos.campos.asunto}
+          valor={valores.asunto}
+          autoComplete="off"
+          onCambio={actualizar}
+          onSalir={alSalir}
         />
       </div>
-      <div>
-        <label className="campo-label" htmlFor="contacto-asunto">
-          {conversemos.campos.asunto}
-        </label>
-        <input id="contacto-asunto" name="asunto" className="campo" />
-      </div>
-      <div>
-        <label className="campo-label" htmlFor="contacto-mensaje">
+
+      <div className="campo-flotante">
+        <textarea
+          id="contacto-mensaje"
+          name="mensaje"
+          rows={4}
+          className="campo"
+          placeholder=" "
+          value={valores.mensaje}
+          onChange={(evento) => actualizar('mensaje', evento.target.value)}
+        />
+        <label htmlFor="contacto-mensaje" className="campo-label">
           {conversemos.campos.mensaje}
         </label>
-        <textarea id="contacto-mensaje" name="mensaje" rows={4} className="campo" />
       </div>
 
-      <button
-        type="submit"
-        disabled={estado === 'enviando'}
-        className={cx(
-          'btn btn--morado w-full justify-center',
-          estado === 'enviando' && 'opacity-70',
-        )}
-      >
-        {estado === 'enviando' ? 'Enviando…' : conversemos.enviar}
-      </button>
+      <div className="formulario__pie">
+        <p className="formulario__nota">
+          Tus datos se envían de forma segura al CRM de Blis Corp.
+        </p>
+        <button
+          type="submit"
+          disabled={estado === 'enviando'}
+          className={cx('btn-tech btn-tech--primario', estado === 'enviando' && 'opacity-70')}
+        >
+          <span>{estado === 'enviando' ? 'Enviando…' : conversemos.enviar}</span>
+          {estado === 'enviando' ? (
+            <span
+              aria-hidden="true"
+              className="h-4 w-4 animate-spin rounded-full border-2 border-current/30 border-t-current"
+            />
+          ) : (
+            <IconoFlecha className="h-4 w-4" />
+          )}
+        </button>
+      </div>
 
-      <div aria-live="polite" className="min-h-5 text-sm">
-        {estado === 'ok' && <p className="text-ag-verde">{conversemos.agradecimiento}</p>}
-        {estado === 'error' && <p className="text-red-600">{error}</p>}
+      <div aria-live="polite" className="min-h-5">
+        {estado === 'error' && errorGlobal ? (
+          <p className="flex items-center gap-2 text-[0.78rem] text-[#ff9dac]">{errorGlobal}</p>
+        ) : null}
       </div>
     </form>
+  )
+}
+
+function CampoFormulario({
+  id,
+  nombre,
+  etiqueta,
+  valor,
+  error,
+  tipo = 'text',
+  autoComplete,
+  onCambio,
+  onSalir,
+}: {
+  id: string
+  nombre: Campo
+  etiqueta: string
+  valor: string
+  error?: string
+  tipo?: string
+  autoComplete?: string
+  onCambio: (campo: Campo, valor: string) => void
+  onSalir: (campo: Campo) => void
+}) {
+  return (
+    <div>
+      <div className="campo-flotante">
+        <input
+          id={id}
+          name={nombre}
+          type={tipo}
+          className="campo"
+          placeholder=" "
+          autoComplete={autoComplete}
+          value={valor}
+          aria-invalid={Boolean(error)}
+          aria-describedby={error ? `${id}-error` : undefined}
+          required={nombre !== 'asunto'}
+          onChange={(evento) => onCambio(nombre, evento.target.value)}
+          onBlur={() => onSalir(nombre)}
+        />
+        <label htmlFor={id} className="campo-label">
+          {etiqueta}
+        </label>
+      </div>
+      {error ? (
+        <p id={`${id}-error`} className="campo__error" role="alert">
+          <IconoAlerta className="h-3 w-3" />
+          {error}
+        </p>
+      ) : null}
+    </div>
   )
 }

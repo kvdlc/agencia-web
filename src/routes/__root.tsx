@@ -32,7 +32,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'theme-color', content: '#5956E9' },
+      { name: 'theme-color', content: '#0A0A12' },
       { title: sitio.titulo },
       { name: 'description', content: sitio.descripcion },
       { name: 'robots', content: 'index, follow' },
@@ -54,7 +54,7 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'stylesheet', href: stylesCss },
-      { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/montserrat-latin.woff2', crossOrigin: 'anonymous' },
+      { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/manrope-latin.woff2', crossOrigin: 'anonymous' },
       { rel: 'preload', as: 'image', href: imagenes.hero, fetchPriority: 'high' },
     ],
     scripts: [{ type: 'application/ld+json', children: JSON.stringify(jsonLd) }],

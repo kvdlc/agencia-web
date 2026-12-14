@@ -1,10 +1,18 @@
 import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createElement } from 'react'
+import { existsSync, readFileSync } from 'node:fs'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { AgenciaHome } from '~/components/agencia/AgenciaHome'
 import { galeriasPortafolio, portafolio, testimonios, precios, servicios, herramientas } from '~/data/contenido'
 
 const html = renderToStaticMarkup(createElement(AgenciaHome))
+const raiz = resolve(dirname(fileURLToPath(import.meta.url)), '../../..')
+const css = readFileSync(resolve(raiz, 'src/styles.css'), 'utf8')
+
+const imagenesHtml = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => m[0])
+const fuentesHtml = [...html.matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1])
 
 /** Texto plano sin etiquetas, para comparar titulares. */
 const texto = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
@@ -111,6 +119,38 @@ describe('textos clave', () => {
     expect(texto).toContain('Enviar')
     expect(html).toContain('name="nombre"')
     expect(html).toContain('name="celular"')
+  })
+})
+
+describe('estructura y assets', () => {
+  it('mantiene las 14 secciones dentro de main', () => {
+    const main = html.match(/<main[\s\S]*?<\/main>/)?.[0] ?? ''
+    expect((main.match(/<section/g) ?? []).length).toBe(14)
+    for (const seccion of main.match(/<section[^>]*>/g) ?? []) {
+      expect(seccion).toContain('seccion')
+    }
+  })
+
+  it('conserva las 189 imágenes y todas existen en public/', () => {
+    expect(fuentesHtml).toHaveLength(189)
+    const unicas = [...new Set(fuentesHtml)]
+    const faltantes = unicas.filter((f) => !existsSync(resolve(raiz, 'public', f.slice(1))))
+    expect(faltantes).toEqual([])
+  })
+
+  it('todas las imágenes declaran ancho y alto (sin CLS)', () => {
+    const sinDimensiones = imagenesHtml.filter(
+      (tag) => !/\bwidth="\d+"/.test(tag) || !/\bheight="\d+"/.test(tag),
+    )
+    expect(sinDimensiones).toEqual([])
+  })
+
+  it('blinda el layout contra desbordes horizontales', () => {
+    expect(css).toMatch(/html\s*\{[^}]*overflow-x:\s*clip/s)
+    expect(css).toMatch(/body\s*\{[^}]*overflow-x:\s*clip/s)
+    expect(css).toMatch(/\.seccion\s*\{[^}]*overflow:\s*hidden/s)
+    expect(css).not.toContain('100vw')
+    expect(html).not.toContain('w-screen')
   })
 })
 
