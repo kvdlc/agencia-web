@@ -69,6 +69,28 @@ Envía nombre, correo, celular, asunto y mensaje al CRM central de Blis Corp:
 El envío se hace desde el servidor (server function) para evitar CORS; si falla, el formulario
 muestra el error sin perder los datos.
 
+## Despliegue (Coolify)
+
+Vive en **https://agencia2.blis-corp.com** para comparar con el original antes de mover el dominio
+principal (`agencia.blis-corp.com`, que sigue en el WordPress).
+
+| Dato | Valor |
+|------|-------|
+| App | `agencia-web` |
+| uuid | `brnfiktqqa1d9evyjqtgsy3d` |
+| Proyecto / entorno | `Proyectos` / `production` |
+| Build | `build_pack=dockerfile`, `dockerfile_location=/Dockerfile`, `ports_exposes=3000` |
+| Repo | `kvdlc/agencia-web` rama `main` |
+| Healthcheck | desactivado |
+| Variables | `VITE_PROYECTO=agencia` (buildtime+runtime), `LEADS_INTERNAL_TOKEN` (runtime) |
+
+`public/robots.txt` y `public/sitemap.xml` apuntan a `agencia2.blis-corp.com`. Al mover el dominio
+principal hay que cambiarlos a `https://agencia.blis-corp.com` (el `canonical` de `src/data/contenido.ts`
+ya apunta ahí), además de actualizar el dominio de la app en Coolify.
+
+La app vieja (`busy-bison-ozznykmqvcl8r7htmxyiakdx`, uuid `ozznykmqvcl8r7htmxyiakdx`) quedó detenida
+y sin dominio, sin borrar, para poder volver atrás.
+
 ## Notas de fidelidad
 
 El sitio original **no ejecuta Divi Supreme**: los shortcodes `[dsm_image_carousel]`,
